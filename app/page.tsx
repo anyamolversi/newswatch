@@ -2,7 +2,8 @@ import Link from "next/link";
 import { StoryArtwork } from "@/components/story-artwork";
 import { reader } from "@/lib/reader";
 
-function formatDate(value: string) {
+function formatDate(value: string | null) {
+  if (!value) return "DATE NOT SET";
   return new Intl.DateTimeFormat("en-GB", {
     day: "2-digit",
     month: "short",
@@ -38,7 +39,7 @@ export default async function HomePage() {
   const featured = stories.find(({ entry }) => entry.featured) ?? stories[0];
   const latest = stories
     .filter((story) => story.slug !== featured?.slug)
-    .sort((a, b) => b.entry.publishedAt.localeCompare(a.entry.publishedAt));
+    .sort((a, b) => (b.entry.publishedAt ?? "").localeCompare(a.entry.publishedAt ?? ""));
 
   return (
     <div className="site-shell">
