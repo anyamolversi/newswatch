@@ -41,7 +41,9 @@ export default async function StoryPage({ params }: StoryPageProps) {
     throw new Error("This story contains invalid Markdoc content.");
   }
 
-  const content = Markdoc.transform(node);
+  // Keystatic and the app can resolve compatible Markdoc types from separate
+  // package copies; the runtime node shape is already validated above.
+  const content = Markdoc.transform(node as never);
 
   return (
     <div className="site-shell story-page">
@@ -67,7 +69,7 @@ export default async function StoryPage({ params }: StoryPageProps) {
             <p className="story-standfirst">{story.standfirst}</p>
             <div className="story-byline">
               <span>BY BYLINE/BYTE DESK</span>
-              <span>{formatDate(story.publishedAt)}</span>
+              <span>{story.publishedAt ? formatDate(story.publishedAt) : "DATE NOT SET"}</span>
             </div>
           </div>
           <StoryArtwork variant={story.artwork} hero />
