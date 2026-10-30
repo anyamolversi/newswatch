@@ -96,7 +96,6 @@ export default async function HomePage() {
                   </a>
                 ) : null}
               </div>
-              <span className="hero-side-note">A HUMAN QUESTION<br />FOR A MACHINE AGE</span>
             </div>
             <div className="hero-art-wrap">
               {featured ? (
