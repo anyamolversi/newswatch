@@ -19,10 +19,16 @@ function StoryCard({ story, index }: { story: Story; index: number }) {
 
   return (
     <article className={`story-card story-card--${index + 1}`}>
-      <Link className="story-card__art-link" href={`/stories/${slug}`} aria-label={`Read: ${entry.title}`}>
+      <a
+        className="story-card__art-link"
+        href={entry.sourceUrl || `/stories/${slug}`}
+        target={entry.sourceUrl ? "_blank" : undefined}
+        rel={entry.sourceUrl ? "noreferrer" : undefined}
+        aria-label={entry.sourceUrl ? `Read original source: ${entry.sourceName}` : `Read: ${entry.title}`}
+      >
         <StoryArtwork variant={entry.artwork} />
         <span className="card-arrow" aria-hidden="true">↗</span>
-      </Link>
+      </a>
       <div className="story-card__meta">
         <span>{entry.category}</span>
         <span>{formatDate(entry.publishedAt)}</span>
