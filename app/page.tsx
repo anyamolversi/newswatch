@@ -29,7 +29,14 @@ function StoryCard({ story, index }: { story: Story; index: number }) {
       </div>
       <h3><Link href={`/stories/${slug}`}>{entry.title}</Link></h3>
       <p>{entry.standfirst}</p>
-      <Link className="text-link" href={`/stories/${slug}`}>Read the story <span>↗</span></Link>
+      <div className="story-card__links">
+        <Link className="text-link" href={`/stories/${slug}`}>Read the story <span>↗</span></Link>
+        {entry.sourceUrl ? (
+          <a className="source-link" href={entry.sourceUrl} target="_blank" rel="noreferrer" aria-label={`Read original source: ${entry.sourceName}`}>
+            Original source <span>↗</span>
+          </a>
+        ) : null}
+      </div>
     </article>
   );
 }
@@ -45,7 +52,12 @@ export default async function HomePage() {
     <div className="site-shell">
       <header className="site-header">
         <Link className="brand-lockup" href="/" aria-label="Byline/Byte home">
-          <span className="brand-symbol" aria-hidden="true">B<span>/</span>B</span>
+          <svg className="brand-symbol" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+            <circle cx="20" cy="20" r="19" />
+            <text x="6" y="25" fontSize="13" fontWeight="700">B</text>
+            <path d="M22 9 18 31" />
+            <text x="23" y="25" fontSize="13" fontWeight="700">B</text>
+          </svg>
           <span className="brand-name">BYLINE<span>/</span>BYTE</span>
         </Link>
         <nav className="main-nav" aria-label="Main navigation">
@@ -70,13 +82,20 @@ export default async function HomePage() {
               <p className="hero-deck">
                 {featured?.entry.standfirst ?? "A closer look at the people, policies and power shaping journalism’s next chapter."}
               </p>
-              {featured ? (
-                <Link className="hero-link" href={`/stories/${featured.slug}`}>
-                  Read the lead story <span aria-hidden="true">↗</span>
-                </Link>
-              ) : (
-                <Link className="hero-link" href="/keystatic">Add the first story <span aria-hidden="true">↗</span></Link>
-              )}
+              <div className="hero-actions">
+                {featured ? (
+                  <Link className="hero-link" href={`/stories/${featured.slug}`}>
+                    Read the lead story <span aria-hidden="true">↗</span>
+                  </Link>
+                ) : (
+                  <Link className="hero-link" href="/keystatic">Add the first story <span aria-hidden="true">↗</span></Link>
+                )}
+                {featured?.entry.sourceUrl ? (
+                  <a className="hero-source-link" href={featured.entry.sourceUrl} target="_blank" rel="noreferrer" aria-label={`Read original source: ${featured.entry.sourceName}`}>
+                    Original source <span aria-hidden="true">↗</span>
+                  </a>
+                ) : null}
+              </div>
               <span className="hero-side-note">A HUMAN QUESTION<br />FOR A MACHINE AGE</span>
             </div>
             <div className="hero-art-wrap">
@@ -139,7 +158,12 @@ export default async function HomePage() {
 
       <footer className="site-footer">
         <Link className="brand-lockup brand-lockup--footer" href="/">
-          <span className="brand-symbol" aria-hidden="true">B<span>/</span>B</span>
+          <svg className="brand-symbol" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+            <circle cx="20" cy="20" r="19" />
+            <text x="6" y="25" fontSize="13" fontWeight="700">B</text>
+            <path d="M22 9 18 31" />
+            <text x="23" y="25" fontSize="13" fontWeight="700">B</text>
+          </svg>
           <span className="brand-name">BYLINE<span>/</span>BYTE</span>
         </Link>
         <p>How AI is changing journalism.</p>
