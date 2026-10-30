@@ -396,7 +396,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .story-art--discovery .art-window { background: var(--orange); color: var(--ink); }
 .story-art--discovery .art-highlight { background: var(--mint); }
 .story-art--byline .art-window { background: #171717; }
-.story-art--byline .art-paper-title { color: var(--blue); }
+.story-art--byline .art-paper-title { color: var(--ink); }
 
 .story-main { padding: 40px clamp(20px, 8vw, 124px) 100px; }
 .back-link { display: inline-block; margin: 0 0 38px; color: var(--muted); font: 700 9px/1 var(--font-sans), sans-serif; letter-spacing: .12em; }
