@@ -49,7 +49,12 @@ export default async function StoryPage({ params }: StoryPageProps) {
     <div className="site-shell story-page">
       <header className="site-header">
         <Link className="brand-lockup" href="/" aria-label="Byline/Byte home">
-          <span className="brand-symbol" aria-hidden="true">B<span>/</span>B</span>
+          <svg className="brand-symbol" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+            <circle cx="20" cy="20" r="19" />
+            <text x="6" y="25" fontSize="13" fontWeight="700">B</text>
+            <path d="M22 9 18 31" />
+            <text x="23" y="25" fontSize="13" fontWeight="700">B</text>
+          </svg>
           <span className="brand-name">BYLINE<span>/</span>BYTE</span>
         </Link>
         <nav className="main-nav" aria-label="Main navigation">
@@ -93,7 +98,12 @@ export default async function StoryPage({ params }: StoryPageProps) {
 
       <footer className="site-footer">
         <Link className="brand-lockup brand-lockup--footer" href="/">
-          <span className="brand-symbol" aria-hidden="true">B<span>/</span>B</span>
+          <svg className="brand-symbol" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+            <circle cx="20" cy="20" r="19" />
+            <text x="6" y="25" fontSize="13" fontWeight="700">B</text>
+            <path d="M22 9 18 31" />
+            <text x="23" y="25" fontSize="13" fontWeight="700">B</text>
+          </svg>
           <span className="brand-name">BYLINE<span>/</span>BYTE</span>
         </Link>
         <p>How AI is changing journalism.</p>
