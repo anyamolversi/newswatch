@@ -86,7 +86,7 @@ export default async function StoryPage({ params }: StoryPageProps) {
             <span className="source-disclosure">This brief is based on the linked source. Follow it for the full research or reporting.</span>
           </aside>
           <article className="prose">
-            {Markdoc.renderers.react(content, React)}
+            {Markdoc.renderers.react(content as never, React as never)}
           </article>
         </div>
       </main>
