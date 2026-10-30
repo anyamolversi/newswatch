@@ -8,6 +8,11 @@ import { reader } from "@/lib/reader";
 
 type StoryPageProps = { params: Promise<{ slug: string }> };
 
+export async function generateStaticParams() {
+  const stories = await reader.collections.stories.all();
+  return stories.map(({ slug }) => ({ slug }));
+}
+
 function formatDate(value: string) {
   return new Intl.DateTimeFormat("en-GB", {
     day: "2-digit",
