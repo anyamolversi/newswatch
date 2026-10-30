@@ -35,7 +35,7 @@ export default async function StoryPage({ params }: StoryPageProps) {
   if (!story) notFound();
 
   const { node } = await story.content();
-  const errors = Markdoc.validate(node);
+  const errors = Markdoc.validate(node as never);
   if (errors.length > 0) {
     console.error(`Invalid Markdoc in story “${slug}”`, errors);
     throw new Error("This story contains invalid Markdoc content.");
