@@ -359,23 +359,6 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .art-window-line { display: block; width: 83%; height: 2px; margin-top: 13px; background: rgba(244,240,230,.5); }
 .art-window-line--short { width: 57%; margin-top: 6px; }
 .art-cursor { position: absolute; right: 16%; top: 31%; width: 2px; height: 21px; background: var(--cream); }
-.art-stamp {
-  position: absolute;
-  z-index: 3;
-  right: 9%;
-  bottom: 7%;
-  width: 76px;
-  height: 76px;
-  display: grid;
-  place-content: center;
-  border: 1px solid var(--ink);
-  border-radius: 50%;
-  background: var(--orange);
-  text-align: center;
-  font: 700 8px/.95 var(--font-display), sans-serif;
-  letter-spacing: .02em;
-  transform: rotate(11deg);
-}
 .art-orbit { position: absolute; z-index: 0; width: 23px; height: 23px; border: 1px solid var(--blue); border-radius: 50%; }
 .art-orbit--one { top: 23%; right: 13%; }
 .art-orbit--two { bottom: 20%; left: 8%; width: 12px; height: 12px; background: var(--orange); }
@@ -386,7 +369,6 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .story-art--hero .art-window { right: 5%; top: 29%; width: 57%; min-height: 41%; }
 .story-art--hero .art-window-bar { height: 31px; }
 .story-art--hero .art-window-body { padding: 14% 8%; }
-.story-art--hero .art-stamp { right: 6%; bottom: 8%; width: 96px; height: 96px; font-size: 10px; }
 .story-art--hero .art-highlight { font-size: clamp(15px, 1.8vw, 23px); }
 .story-art--hero .art-window-line { margin-top: 20px; }
 .story-art--hero .art-window-line--short { margin-top: 9px; }
