@@ -50,7 +50,6 @@ export function StoryArtwork({
           <span className="art-window-line art-window-line--short" />
         </div>
       </div>
-      <div className="art-stamp">HUMAN<br />IN THE LOOP</div>
       <span className="art-orbit art-orbit--one" />
       <span className="art-orbit art-orbit--two" />
     </div>
