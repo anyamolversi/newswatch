@@ -25,6 +25,7 @@ export default config({
         category: fields.select({
           label: "Section",
           options: [
+            { label: "Media & Technology", value: "Media & Technology" },
             { label: "People & trust", value: "People & trust" },
             { label: "Newsroom practice", value: "Newsroom practice" },
             { label: "Platforms & discovery", value: "Platforms & discovery" },
@@ -33,6 +34,7 @@ export default config({
           defaultValue: "Newsroom practice",
         }),
         publishedAt: fields.date({ label: "Publication date" }),
+        readingTime: fields.text({ label: "Reading time (for example 5 min)" }),
         sourceName: fields.text({ label: "Original source name" }),
         sourceUrl: fields.url({ label: "Original source URL" }),
         artwork: fields.select({
