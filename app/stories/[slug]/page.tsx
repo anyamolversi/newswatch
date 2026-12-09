@@ -19,7 +19,7 @@ function formatDate(value: string) {
     month: "long",
     year: "numeric",
     timeZone: "UTC",
-  }).format(new Date(`${value}T12:00:00Z`));
+  }).format(new Date(value + "T12:00:00Z"));
 }
 
 export async function generateMetadata({ params }: StoryPageProps): Promise<Metadata> {
@@ -28,7 +28,7 @@ export async function generateMetadata({ params }: StoryPageProps): Promise<Meta
 
   if (!story) return { title: "Story not found — Byline/Byte" };
   return {
-    title: `${story.title} — Byline/Byte`,
+    title: story.title + " — Byline/Byte",
     description: story.standfirst,
   };
 }
@@ -42,7 +42,7 @@ export default async function StoryPage({ params }: StoryPageProps) {
   const { node } = await story.content();
   const errors = Markdoc.validate(node as never);
   if (errors.length > 0) {
-    console.error(`Invalid Markdoc in story “${slug}”`, errors);
+    console.error("Invalid Markdoc in story “" + slug + "”", errors);
     throw new Error("This story contains invalid Markdoc content.");
   }
 
@@ -80,21 +80,22 @@ export default async function StoryPage({ params }: StoryPageProps) {
             <div className="story-byline">
               <span>BY BYLINE/BYTE DESK</span>
               <span>{story.publishedAt ? formatDate(story.publishedAt) : "DATE NOT SET"}</span>
+              {story.readingTime ? <span>{story.readingTime.toUpperCase()} READ</span> : null}
             </div>
           </div>
           <StoryArtwork variant={story.artwork} hero />
         </div>
-        <div className="story-body-grid">
-          <aside className="story-source">
-            <span className="section-index">SOURCE MATERIAL</span>
-            <p>{story.sourceName}</p>
-            {story.sourceUrl ? (
+        <div className={"story-body-grid" + (story.sourceUrl ? "" : " story-body-grid--original")}>
+          {story.sourceUrl ? (
+            <aside className="story-source">
+              <span className="section-index">SOURCE MATERIAL</span>
+              {story.sourceName ? <p>{story.sourceName}</p> : null}
               <a href={story.sourceUrl} target="_blank" rel="noreferrer">
                 Read the original source <span>↗</span>
               </a>
-            ) : null}
-            <span className="source-disclosure">This brief is based on the linked source. Follow it for the full research or reporting.</span>
-          </aside>
+              <span className="source-disclosure">This brief is based on the linked source. Follow it for the full research or reporting.</span>
+            </aside>
+          ) : null}
           <article className="prose">
             {Markdoc.renderers.react(content as never, React as never)}
           </article>
