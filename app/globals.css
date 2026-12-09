@@ -491,3 +491,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .source-link { display: inline-flex; align-items: center; gap: 7px; color: var(--muted); font-size: 10px; font-weight: 700; }
 .source-link span { color: var(--orange); font-size: 14px; }
 .source-link:hover { color: var(--blue); }
+
+
+.story-body-grid--original { grid-template-columns: minmax(0,1fr); }
+.story-body-grid--original .prose { margin-inline: auto; }
