@@ -4,6 +4,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import React from "react";
 import { StoryArtwork } from "@/components/story-artwork";
+import { StoryInsights } from "@/components/story-insights";
 import { reader } from "@/lib/reader";
 
 type StoryPageProps = { params: Promise<{ slug: string }> };
@@ -46,8 +47,6 @@ export default async function StoryPage({ params }: StoryPageProps) {
     throw new Error("This story contains invalid Markdoc content.");
   }
 
-  // Keystatic and the app can resolve compatible Markdoc types from separate
-  // package copies; the runtime node shape is already validated above.
   const content = Markdoc.transform(node as never);
 
   return (
@@ -93,13 +92,14 @@ export default async function StoryPage({ params }: StoryPageProps) {
               <a href={story.sourceUrl} target="_blank" rel="noreferrer">
                 Read the original source <span>↗</span>
               </a>
-              <span className="source-disclosure">This brief is based on the linked source. Follow it for the full research or reporting.</span>
+              <span className="source-disclosure">Open the source to check the original reporting, figures and methods.</span>
             </aside>
           ) : null}
           <article className="prose">
             {Markdoc.renderers.react(content as never, React as never)}
           </article>
         </div>
+        <StoryInsights slug={slug} />
       </main>
 
       <footer className="site-footer">
