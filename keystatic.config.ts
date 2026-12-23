@@ -26,6 +26,9 @@ export default config({
           label: "Section",
           options: [
             { label: "Media & Technology", value: "Media & Technology" },
+            { label: "Technology & Environment", value: "Technology & Environment" },
+            { label: "Language, Culture & Technology", value: "Language, Culture & Technology" },
+            { label: "Education & Society", value: "Education & Society" },
             { label: "Verification & Disinformation", value: "Verification & Disinformation" },
             { label: "People & trust", value: "People & trust" },
             { label: "Newsroom practice", value: "Newsroom practice" },
