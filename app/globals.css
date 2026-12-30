@@ -1051,3 +1051,10 @@ button, a { -webkit-tap-highlight-color: transparent; }
   .epilogue__opening { grid-template-columns: 1fr; }
   .epilogue__elephant { width: 80px; }
 }
+
+/* Let each card take its full height, including wrapped headlines. */
+.editorial-stories__rest { row-gap: clamp(24px, 3vw, 48px); align-items: start; }
+.editorial-stories__rest .editorial-card:nth-child(3) { margin-top: 0; }
+@media (max-width: 600px) {
+  .editorial-stories__rest { row-gap: 0; }
+}

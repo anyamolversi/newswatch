@@ -135,7 +135,7 @@ function EditorialEpilogue() {
           <div className="epilogue__body">
             <div>
               <h3>The human brief</h3>
-              <p>Anna set the visual direction recorded for this project, from the ultramarine and warm ivory palette to the bold type and editorial layouts. Orange marks the moments we wanted to draw the eye. The aim was a publication with a point of view, centred on AI and journalism.</p>
+              <p>Vilte and Anna shaped Byline/Byte around a question they wanted readers to sit with. What happens to journalism when AI becomes part of the newsroom? Their brief paired bold editorial typography with ultramarine and warm ivory. Orange draws the eye to key moments, while mint highlights information worth pausing over. The layouts give headlines room to land and let illustrations support the story. Throughout the revisions, they pushed for clearer copy, more useful graphics and an experiment with a little dry humour.</p>
             </div>
             <div>
               <h3>Building with Codex</h3>
@@ -151,7 +151,7 @@ function EditorialEpilogue() {
             </div>
             <div>
               <h3>Checking the evidence</h3>
-              <p>The experiment links to the <a href="https://www.hepi.ac.uk/reports/student-generative-ai-survey-2026/">HEPI survey</a> and the <a href="https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary">IEA forecast</a>. Their figures were checked against those sources during development. Article pages link to sources where supplied. A complete independent fact-check of every article has not been documented. The authors should confirm the final checks and bylines before publication.</p>
+              <p>Vilte and Anna fact-checked the articles and their claims. Article pages link to original sources where supplied. The headline experiment draws on the <a href="https://www.hepi.ac.uk/reports/student-generative-ai-survey-2026/">HEPI survey</a> and the <a href="https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary">IEA forecast</a>. The figures were checked against those sources during development. AI helped shape the presentation, while the responsibility for checking the evidence stayed with the editors.</p>
             </div>
             <div>
               <h3>The awkward bit</h3>
