@@ -3,9 +3,39 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import React from "react";
+import { ReadingProgress } from "@/components/reading-progress";
 import { StoryArtwork } from "@/components/story-artwork";
 import { StoryInsights } from "@/components/story-insights";
 import { reader } from "@/lib/reader";
+
+async function RelatedStories({ slug }: { slug: string }) {
+  const stories = await reader.collections.stories.all();
+  const connections: Record<string, string[]> = {
+    "the-university-assignment-is-no-longer-what-it-used-to-be": ["the-entry-level-journalist-is-becoming-an-endangered-species", "seeing-is-no-longer-believing-the-crisis-of-visual-evidence"],
+    "the-entry-level-journalist-is-becoming-an-endangered-species": ["the-university-assignment-is-no-longer-what-it-used-to-be", "seeing-is-no-longer-believing-the-crisis-of-visual-evidence"],
+    "seeing-is-no-longer-believing-the-crisis-of-visual-evidence": ["the-entry-level-journalist-is-becoming-an-endangered-species", "lost-in-translation-can-ai-save-the-worlds-smaller-languages"],
+    "lost-in-translation-can-ai-save-the-worlds-smaller-languages": ["the-entry-level-journalist-is-becoming-an-endangered-species", "seeing-is-no-longer-believing-the-crisis-of-visual-evidence"],
+    "the-environmental-cost-of-asking-ai-a-question": ["the-university-assignment-is-no-longer-what-it-used-to-be", "lost-in-translation-can-ai-save-the-worlds-smaller-languages"],
+  };
+  const order = connections[slug] ?? [];
+  const related = stories.filter(story => story.slug !== slug && order.includes(story.slug))
+    .sort((a, b) => order.indexOf(a.slug) - order.indexOf(b.slug)).slice(0, 2);
+  if (!related.length) return null;
+  return (
+    <section className="related-stories" aria-labelledby="related-title">
+      <h2 id="related-title">Keep reading.</h2>
+      <div className="related-stories__grid">
+        {related.map(({ slug: key, entry }) => (
+          <Link href={`/stories/${key}`} key={key}>
+            <span>{entry.category}</span>
+            <strong>{entry.title}</strong>
+            <span aria-hidden="true">↗</span>
+          </Link>
+        ))}
+      </div>
+    </section>
+  );
+}
 
 type StoryPageProps = { params: Promise<{ slug: string }> };
 
@@ -22,6 +52,8 @@ export async function generateMetadata({ params }: StoryPageProps): Promise<Meta
   return {
     title: `${story.title} | Byline/Byte`,
     description: story.standfirst,
+    openGraph: { title: story.title, description: story.standfirst, type: "article", url: `/stories/${slug}`, images: [`/stories/${slug}/opengraph-image`] },
+    twitter: { card: "summary_large_image", title: story.title, description: story.standfirst },
   };
 }
 
@@ -44,6 +76,7 @@ export default async function StoryPage({ params }: StoryPageProps) {
 
   return (
     <div className="site-shell story-page">
+      <ReadingProgress />
       <a className="skip-link" href="#main-content">Skip to content</a>
       <header className="site-header">
         <Link className="brand-lockup" href="/" aria-label="Byline/Byte home">
@@ -55,7 +88,7 @@ export default async function StoryPage({ params }: StoryPageProps) {
           </svg>
           <span className="brand-name">BYLINE<span>/</span>BYTE</span>
         </Link>
-        <Link className="header-cta" href="/#stories">All five stories <span>↖</span></Link>
+        <Link className="header-cta" href="/#stories">All stories <span>↖</span></Link>
       </header>
 
       <main className="story-main" id="main-content">
@@ -80,6 +113,7 @@ export default async function StoryPage({ params }: StoryPageProps) {
           </article>
         </div>
         <StoryInsights slug={slug} />
+        <RelatedStories slug={slug} />
       </main>
 
       <footer className="site-footer">
