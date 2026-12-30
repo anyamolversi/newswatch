@@ -31,6 +31,17 @@ const rounds = [
 
 type Choice = { round: number; version: number };
 
+const headlineEmphasis = [
+  ["Almost all", "most students", "new study partner", "12%"],
+  ["nearly twice", "950 TWh", "power bill", "950 TWh"]
+];
+
+function highlightHeadline(title: string, phrase: string) {
+  const index = title.indexOf(phrase);
+  if (index < 0) return title;
+  return <>{title.slice(0, index)}<mark>{phrase}</mark>{title.slice(index + phrase.length)}</>;
+}
+
 function parseChoices(hash: string): Choice[] {
   const match = /^#framing-result=([0-3]),([0-3])$/.exec(hash);
   return match ? [{ round: 0, version: Number(match[1]) }, { round: 1, version: Number(match[2]) }] : [];
@@ -96,7 +107,54 @@ export function FramingLab() {
     }
   }
   const pickedFrames = choices.map(c => rounds[c.round].versions[c.version].frame);
-  const resultTitle = pickedFrames[0] === pickedFrames[1] ? "A consistent eye." : "A change of lens.";
+  function downloadReceipt() {
+    const canvas = document.createElement("canvas");
+    canvas.width = 1200;
+    canvas.height = 1400;
+    const ctx = canvas.getContext("2d");
+    if (!ctx || !complete) return;
+    ctx.fillStyle = "#2939d8";
+    ctx.fillRect(0, 0, 1200, 1400);
+    ctx.fillStyle = "#f4f0e6";
+    ctx.fillRect(75, 75, 1050, 1250);
+    ctx.fillStyle = "#171717";
+    ctx.font = "bold 30px sans-serif";
+    ctx.fillText("BYLINE/BYTE", 125, 145);
+    ctx.font = "bold 76px sans-serif";
+    ctx.fillText("Your algorithm", 125, 250);
+    ctx.fillText("has receipts.", 125, 335);
+    ctx.fillStyle = "#f26a3d";
+    ctx.fillRect(125, 370, 950, 8);
+    choices.forEach((choice, i) => {
+      const version = rounds[choice.round].versions[choice.version];
+      const y = 450 + i * 365;
+      ctx.fillStyle = "#2939d8";
+      ctx.font = "bold 30px sans-serif";
+      ctx.fillText(rounds[choice.round].topic.toUpperCase(), 125, y);
+      ctx.fillStyle = "#171717";
+      ctx.font = "bold 42px sans-serif";
+      ctx.fillText(version.frame, 125, y + 60);
+      ctx.font = "32px sans-serif";
+      const words = ("Emphasis: " + version.emphasis).split(" ");
+      let line = "", lineY = y + 120;
+      words.forEach(word => {
+        const test = line + word + " ";
+        if (ctx.measureText(test).width > 940 && line) {
+          ctx.fillText(line, 125, lineY);
+          line = word + " ";
+          lineY += 42;
+        } else line = test;
+      });
+      ctx.fillText(line, 125, lineY);
+    });
+    ctx.fillStyle = "#171717";
+    ctx.font = "italic 30px serif";
+    ctx.fillText("A headline is a choice. So is clicking it.", 125, 1250);
+    const link = document.createElement("a");
+    link.download = "byline-byte-receipt.png";
+    link.href = canvas.toDataURL("image/png");
+    link.click();
+  }
   const resultUrl = complete ? (typeof window !== "undefined" ? window.location.origin + "/#framing-result=" + choices.map(c => c.version).join(",") : "") : "";
 
   return (
@@ -105,17 +163,18 @@ export function FramingLab() {
         <p className="lab-kicker">The editorial experiment</p>
         <h2 id="framing-title">Same facts.<br /><em>Different story.</em></h2>
         <p className="lab-intro">You’ve already made up your mind. You just haven’t read the article yet.</p>
-        <p className="lab-explainer">Pick the opening you’d click. These AI-written examples are prepared in advance from the same evidence.</p>
-        <div className="lab-stage" aria-live="polite">
+        <p className="lab-explainer">Which one would you click? Four openings, one source. These examples were written with AI in advance.</p>
+        <div className="lab-stage">
           <div className="lab-stage__top"><strong id="lab-round" tabIndex={-1}>{current.topic}</strong><span>Round {round + 1} of {rounds.length}</span></div>
-          <div className="lab-options">
+          <div className="newsfeed" aria-label="Simulated newsfeed">
+            <div className="newsfeed__bar"><span className="newsfeed__dot" /> The feed <span>Editorial experiment</span></div>
             {current.versions.map((version, index) => (
-              <article className={"lab-option" + (revealed && chosen?.version === index ? " lab-option--chosen" : "")} key={version.title}>
-                {revealed && <p className="lab-frame">{version.frame}{chosen?.version === index ? " · Your pick" : ""}</p>}
-                <h3>{version.title}</h3>
+              <article className={"feed-post" + (revealed && chosen?.version === index ? " feed-post--chosen" : "")} key={version.title}>
+                {revealed && <p className="feed-post__frame">{version.frame}{chosen?.version === index ? " · Your pick" : ""}</p>}
+                <h3>{revealed ? highlightHeadline(version.title, headlineEmphasis[round][index]) : version.title}</h3>
                 <p>{version.lead}</p>
-                {!revealed && <button type="button" onClick={() => choose(index)}>I’d click this <span aria-hidden="true">↗</span></button>}
-                {revealed && <div className="lab-difference"><p><strong>Emphasis</strong> {version.emphasis}</p><p><strong>Missing context</strong> {version.omitted}</p></div>}
+                {!revealed && <button type="button" onClick={() => choose(index)}>Choose this headline <span aria-hidden="true">↗</span></button>}
+                {revealed && <div className="feed-post__reveal"><p><mark>{version.emphasis}</mark></p><p><strong>Context left out</strong> {version.omitted}</p></div>}
               </article>
             ))}
           </div>
@@ -130,10 +189,19 @@ export function FramingLab() {
         </div>
         {complete && revealed && (
           <div className="lab-result">
-            <p className="lab-kicker">Your reading card</p>
-            <h3>{resultTitle}</h3>
-            <p>You chose {pickedFrames[0].toLowerCase()} for students and {pickedFrames[1].toLowerCase()} for energy. Same evidence, different emphasis.</p>
+            <h3>Your algorithm has receipts.</h3>
+            <div className="receipt-lines">
+              {choices.map((choice, i) => (
+                <div key={choice.round}>
+                  <span>{rounds[choice.round].topic}</span>
+                  <strong>{pickedFrames[i]}</strong>
+                  <p>Emphasis: {rounds[choice.round].versions[choice.version].emphasis}.</p>
+                </div>
+              ))}
+            </div>
+            <p>A headline is a choice. So is clicking it.</p>
             <div className="lab-result__actions">
+              <button type="button" onClick={downloadReceipt}>Download receipt ↓</button>
               {canShare && <button type="button" onClick={() => share(true)}>Share result ↗</button>}
               <button type="button" onClick={() => share(false)}>Copy link</button>
               <button type="button" onClick={reset}>Start again</button>
