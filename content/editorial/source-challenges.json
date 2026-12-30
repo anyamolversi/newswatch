@@ -1,0 +1,46 @@
+[
+  {
+    "issue": "Misleading statistic",
+    "claim": "94% of UK students submit AI-written assignments",
+    "sourceId": "hepi",
+    "evidence": "In a survey of 1,054 full-time UK undergraduates, 94% used generative AI to help with assessed work. 12% directly included AI-generated text.",
+    "difference": "Helping with assessed work covers more than submitting generated text. The 94% and 12% figures answer different questions.",
+    "corrected": "94% of surveyed UK undergraduates used AI to help with assessed work",
+    "claimMark": "submit AI-written assignments",
+    "evidenceMark": "used generative AI to help with assessed work",
+    "excerpt": "94% say they use generative AI to help with assessed work"
+  },
+  {
+    "issue": "Exaggerated conclusion",
+    "claim": "Data centres will double electricity use by 2030",
+    "sourceId": "iea",
+    "evidence": "The IEA’s central projection puts global data-centre electricity consumption at 485 TWh in 2025 and 950 TWh in 2030. Actual demand depends on future developments.",
+    "difference": "The figures are a forecast, with uncertainty around future demand. “Will” turns a projection into a certainty.",
+    "corrected": "IEA projects data-centre electricity use could nearly double by 2030",
+    "claimMark": "will double",
+    "evidenceMark": "central projection",
+    "excerpt": "roughly doubling from 485 TWh in 2025 to 950 TWh in 2030"
+  },
+  {
+    "issue": "Missing context",
+    "claim": "EU pilot gives every language an AI translation tool",
+    "sourceId": "mosaic",
+    "evidence": "The EU-funded MOSAIC pilot delivered AI-supported transcription, translation and subtitling across eight languages, including Catalan, Slovenian and Estonian.",
+    "difference": "The pilot covered eight languages. The source does not establish coverage for every language or a universal public service.",
+    "corrected": "MOSAIC pilot tested AI translation across eight languages",
+    "claimMark": "every language",
+    "evidenceMark": "eight languages",
+    "excerpt": "across eight languages, including under-resourced languages such as Catalan, Slovenian and Estonian"
+  },
+  {
+    "issue": "Fabricated attribution",
+    "claim": "AP says AI-written summaries can go straight to publication",
+    "sourceId": "ap",
+    "evidence": "AP describes an experiment in which AI supplies summaries of journalist-written stories. An AP journalist edits the summaries before they are sent to customers.",
+    "difference": "The attribution reverses the policy described by AP. Its guidance includes a journalist’s review before distribution.",
+    "corrected": "AP experiments with AI summaries reviewed by journalists",
+    "claimMark": "straight to publication",
+    "evidenceMark": "An AP journalist edits the summaries",
+    "excerpt": "which will be edited by an AP journalist as necessary before being sent to customers"
+  }
+]
