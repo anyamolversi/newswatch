@@ -64,7 +64,7 @@ export default async function StoryPage({ params }: StoryPageProps) {
             <h1>{story.title}</h1>
             <p className="story-standfirst">{story.standfirst}</p>
           </div>
-          <StoryArtwork variant={story.artwork} hero />
+          <StoryArtwork slug={slug} hero />
         </div>
         <div className={`story-body-grid${story.sourceUrl ? "" : " story-body-grid--original"}`}>
           {story.sourceUrl ? (
