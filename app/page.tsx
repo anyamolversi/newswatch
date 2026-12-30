@@ -1,24 +1,31 @@
 import Link from "next/link";
+import Image from "next/image";
 import { FramingLab } from "@/components/framing-lab";
 import { StoryArtwork } from "@/components/story-artwork";
 import { reader } from "@/lib/reader";
 
 type Story = Awaited<ReturnType<typeof reader.collections.stories.all>>[number];
 
-function StoryCard({ story }: { story: Story }) {
-  const { entry, slug } = story;
+const displayTitles: Record<string, string> = {
+  "the-environmental-cost-of-asking-ai-a-question": "Your AI Has a Carbon Footprint",
+  "the-university-assignment-is-no-longer-what-it-used-to-be": "The Death of the University Essay?",
+  "seeing-is-no-longer-believing-the-crisis-of-visual-evidence": "Seeing Isn’t Believing Anymore",
+  "the-entry-level-journalist-is-becoming-an-endangered-species": "Who’s Going to Hire the Junior Journalist?",
+  "lost-in-translation-can-ai-save-the-worlds-smaller-languages": "What Happens When AI Doesn’t Speak Your Language?",
+};
 
+function StoryCard({ story, featured = false }: { story: Story; featured?: boolean }) {
+  const { entry, slug } = story;
   return (
-    <article className="story-card">
-      <Link className="story-card__art-link" href={`/stories/${slug}`} aria-label={`Read: ${entry.title}`}>
-        <StoryArtwork slug={slug} />
-        <span className="card-arrow" aria-hidden="true">↗</span>
+    <article className={`story-card editorial-card${featured ? " editorial-card--featured" : ""}`}>
+      <Link className="editorial-card__link" href={`/stories/${slug}`}>
+        <div className="editorial-card__image"><StoryArtwork slug={slug} /><span className="editorial-card__arrow" aria-hidden="true">↗</span></div>
+        <div className="editorial-card__copy">
+          <p className="editorial-card__category">{entry.category}</p>
+          <h3>{displayTitles[slug] ?? entry.title}</h3>
+          {featured && <p className="editorial-card__deck">{entry.standfirst}</p>}
+        </div>
       </Link>
-      <div className="story-card__copy">
-        <h3><Link href={`/stories/${slug}`}>{entry.title}</Link></h3>
-        <p>{entry.standfirst}</p>
-        <Link className="text-link" href={`/stories/${slug}`}>Read the story <span>↗</span></Link>
-      </div>
     </article>
   );
 }
@@ -28,6 +35,10 @@ export default async function HomePage() {
   const orderedStories = [...stories].sort((a, b) =>
     (b.entry.publishedAt ?? "").localeCompare(a.entry.publishedAt ?? ""),
   );
+
+  const featureSlug = "seeing-is-no-longer-believing-the-crisis-of-visual-evidence";
+  const feature = orderedStories.find(story => story.slug === featureSlug);
+  const remaining = orderedStories.filter(story => story.slug !== featureSlug);
 
   return (
     <div className="site-shell">
@@ -57,18 +68,24 @@ export default async function HomePage() {
                 <Link className="hero-source-link" href="#framing">Try the experiment <span aria-hidden="true">→</span></Link>
               </div>
             </div>
-            <div className="hero-art-wrap"><StoryArtwork hero /></div>
+            <figure className="hero-art-wrap hero-collage">
+              <Image src="/editorial-eye.jpg" alt="A halftone human eye layered with tracing paper and an orange editorial pencil mark" fill priority sizes="(max-width: 720px) 100vw, 52vw" />
+              <figcaption>AI-generated editorial collage</figcaption>
+            </figure>
           </div>
         </section>
 
         <section className="latest-section" id="stories" aria-labelledby="stories-title">
           <div className="section-heading">
             <h2 id="stories-title">The<br /><em>stories.</em></h2>
-            <p className="section-intro">The story reaches beyond newsrooms, into classrooms, data centres and languages.</p>
+            <p className="section-intro">Five stories on what happens when the machine joins the conversation.</p>
           </div>
           {orderedStories.length > 0 ? (
-            <div className="stories-grid">
-              {orderedStories.map((story) => <StoryCard key={story.slug} story={story} />)}
+            <div className="editorial-stories">
+              {feature && <StoryCard story={feature} featured />}
+              <div className="editorial-stories__rest">
+                {remaining.map(story => <StoryCard key={story.slug} story={story} />)}
+              </div>
             </div>
           ) : (
             <p className="empty-stories">Stories are on their way.</p>
