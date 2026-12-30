@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 
 const rounds = [
   {
@@ -42,77 +42,12 @@ function highlightHeadline(title: string, phrase: string) {
   return <>{title.slice(0, index)}<mark>{phrase}</mark>{title.slice(index + phrase.length)}</>;
 }
 
-function parseChoices(hash: string): Choice[] {
-  const match = /^#framing-result=([0-3]),([0-3])$/.exec(hash);
-  return match ? [{ round: 0, version: Number(match[1]) }, { round: 1, version: Number(match[2]) }] : [];
-}
-
-export function FramingLab() {
-  const [choices, setChoices] = useState<Choice[]>([]);
-  const [round, setRound] = useState(0);
-  const [revealed, setRevealed] = useState(false);
-  const [notice, setNotice] = useState("");
-  const [canShare, setCanShare] = useState(false);
-
-  useEffect(() => {
-    setCanShare(typeof navigator.share === "function");
-    const restore = () => {
-      const saved = parseChoices(window.location.hash);
-      if (saved.length) {
-        setChoices(saved);
-        setRound(1);
-        setRevealed(true);
-      }
-    };
-    restore();
-    window.addEventListener("hashchange", restore);
-    return () => window.removeEventListener("hashchange", restore);
-  }, []);
-
-  const current = rounds[round];
-  const chosen = choices.find(c => c.round === round);
-  const complete = choices.length === rounds.length;
-  function choose(version: number) {
-    setChoices(previous => [...previous.filter(c => c.round !== round), { round, version }].sort((a, b) => a.round - b.round));
-    setRevealed(true);
-    setNotice("");
-    requestAnimationFrame(() => document.getElementById("lab-evidence")?.focus());
-  }
-  function next() {
-    setRound(1);
-    setRevealed(false);
-    setNotice("");
-    requestAnimationFrame(() => document.getElementById("lab-round")?.focus());
-  }
-  function reset() {
-    setChoices([]);
-    setRound(0);
-    setRevealed(false);
-    setNotice("");
-    if (window.location.hash.startsWith("#framing-result=")) window.history.replaceState(null, "", window.location.pathname + window.location.search + "#framing");
-  }
-  async function share(native: boolean) {
-    const url = new URL(window.location.href);
-    url.hash = "framing-result=" + choices.map(c => c.version).join(",");
-    try {
-      if (native && navigator.share) {
-        await navigator.share({ title: "My Byline/Byte framing choices", text: "Which headlines would you click?", url: url.toString() });
-      } else {
-        await navigator.clipboard.writeText(url.toString());
-        setNotice("Link copied.");
-      }
-    } catch (error) {
-      if (error instanceof Error && error.name === "AbortError") return;
-      setNotice("Copy this link from the field below.");
-    }
-  }
-  const pickedFrames = choices.map(c => rounds[c.round].versions[c.version].frame);
-  function downloadReceipt() {
+function createReceipt(choices: Choice[]): string {
     const canvas = document.createElement("canvas");
     canvas.width = 1200;
     canvas.height = 1400;
     const ctx = canvas.getContext("2d");
-    if (!ctx || !complete) return;
+    if (!ctx || choices.length !== rounds.length) return "";
     ctx.fillStyle = "#2939d8";
     ctx.fillRect(0, 0, 1200, 1400);
     ctx.fillStyle = "#f4f0e6";
@@ -150,11 +85,75 @@ export function FramingLab() {
     ctx.fillStyle = "#171717";
     ctx.font = "italic 30px serif";
     ctx.fillText("A headline is a choice. So is clicking it.", 125, 1250);
-    const link = document.createElement("a");
-    link.download = "byline-byte-receipt.png";
-    link.href = canvas.toDataURL("image/png");
-    link.click();
+    return canvas.toDataURL("image/png");
+}
+
+function parseChoices(hash: string): Choice[] {
+  const match = /^#framing-result=([0-3]),([0-3])$/.exec(hash);
+  return match ? [{ round: 0, version: Number(match[1]) }, { round: 1, version: Number(match[2]) }] : [];
+}
+
+export function FramingLab() {
+  const [choices, setChoices] = useState<Choice[]>([]);
+  const [round, setRound] = useState(0);
+  const [revealed, setRevealed] = useState(false);
+  const [notice, setNotice] = useState("");
+  const [canShare, setCanShare] = useState(false);
+
+  useEffect(() => {
+    setCanShare(typeof navigator.share === "function");
+    const restore = () => {
+      const saved = parseChoices(window.location.hash);
+      if (saved.length) {
+        setChoices(saved);
+        setRound(1);
+        setRevealed(true);
+      }
+    };
+    restore();
+    window.addEventListener("hashchange", restore);
+    return () => window.removeEventListener("hashchange", restore);
+  }, []);
+
+  const current = rounds[round];
+  const chosen = choices.find(c => c.round === round);
+  const complete = choices.length === rounds.length;
+  const receiptImage = useMemo(() => complete && typeof document !== "undefined" ? createReceipt(choices) : "", [choices, complete]);
+  function choose(version: number) {
+    setChoices(previous => [...previous.filter(c => c.round !== round), { round, version }].sort((a, b) => a.round - b.round));
+    setRevealed(true);
+    setNotice("");
+    requestAnimationFrame(() => document.getElementById("lab-evidence")?.focus());
   }
+  function next() {
+    setRound(1);
+    setRevealed(false);
+    setNotice("");
+    requestAnimationFrame(() => document.getElementById("lab-round")?.focus());
+  }
+  function reset() {
+    setChoices([]);
+    setRound(0);
+    setRevealed(false);
+    setNotice("");
+    if (window.location.hash.startsWith("#framing-result=")) window.history.replaceState(null, "", window.location.pathname + window.location.search + "#framing");
+  }
+  async function share(native: boolean) {
+    const url = new URL(window.location.href);
+    url.hash = "framing-result=" + choices.map(c => c.version).join(",");
+    try {
+      if (native && navigator.share) {
+        await navigator.share({ title: "My Byline/Byte framing choices", text: "Which headlines would you click?", url: url.toString() });
+      } else {
+        await navigator.clipboard.writeText(url.toString());
+        setNotice("Link copied.");
+      }
+    } catch (error) {
+      if (error instanceof Error && error.name === "AbortError") return;
+      setNotice("Copy this link from the field below.");
+    }
+  }
+  const pickedFrames = choices.map(c => rounds[c.round].versions[c.version].frame);
   const resultUrl = complete ? (typeof window !== "undefined" ? window.location.origin + "/#framing-result=" + choices.map(c => c.version).join(",") : "") : "";
 
   return (
@@ -201,11 +200,12 @@ export function FramingLab() {
             </div>
             <p>A headline is a choice. So is clicking it.</p>
             <div className="lab-result__actions">
-              <button type="button" onClick={downloadReceipt}>Download receipt ↓</button>
+              {receiptImage && <a className="receipt-download" href={receiptImage} download="byline-byte-receipt.png">Download receipt ↓</a>}
               {canShare && <button type="button" onClick={() => share(true)}>Share result ↗</button>}
               <button type="button" onClick={() => share(false)}>Copy link</button>
               <button type="button" onClick={reset}>Start again</button>
             </div>
+            {receiptImage && <details className="receipt-preview"><summary>Preview your receipt</summary><img src={receiptImage} alt="Your personalised Byline/Byte receipt" /></details>}
             {notice && <p role="status">{notice}</p>}
             {notice.startsWith("Copy this") && <input aria-label="Result link" readOnly value={resultUrl} onFocus={e => e.currentTarget.select()} />}
           </div>
