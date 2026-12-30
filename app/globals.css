@@ -998,3 +998,56 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .receipt-preview { margin-top: 20px; }
 .receipt-preview summary { cursor: pointer; text-decoration: underline; text-underline-offset: 4px; }
 .receipt-preview img { display: block; width: min(100%, 300px); height: auto; margin-top: 14px; }
+
+/* Editorial epilogue and comfortable reading space */
+.epilogue {
+  background: var(--blue);
+  color: var(--cream);
+  padding: clamp(56px, 9vw, 140px) clamp(20px, 5vw, 76px);
+}
+.epilogue__inner { max-width: 1280px; margin: 0 auto; }
+.epilogue__opening { display: grid; grid-template-columns: minmax(0, 1fr) minmax(120px, .27fr); align-items: end; gap: clamp(24px, 5vw, 80px); border-top: 1px solid rgb(244 240 230 / 45%); padding-top: 24px; }
+.epilogue__kicker { margin: 0 0 24px; font-size: 14px; font-weight: 700; }
+.epilogue h2 { margin: 0; font: 700 clamp(48px, 8.8vw, 140px)/.93 var(--font-display), sans-serif; letter-spacing: -.075em; }
+.epilogue h2 em { display: block; color: var(--orange); font-family: var(--font-serif), Georgia, serif; font-weight: 500; letter-spacing: -.06em; }
+.epilogue__elephant { width: 100%; max-width: 230px; justify-self: end; fill: none; stroke: var(--orange); stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
+.epilogue__lead { max-width: 760px; margin: clamp(28px, 4vw, 60px) 0; font: 400 clamp(19px, 2.2vw, 30px)/1.45 var(--font-serif), Georgia, serif; }
+.epilogue__details { border-top: 1px solid rgb(244 240 230 / 55%); border-bottom: 1px solid rgb(244 240 230 / 55%); }
+.epilogue__details summary { display: flex; justify-content: space-between; align-items: center; gap: 20px; cursor: pointer; list-style: none; padding: 20px 0; font: 700 clamp(22px, 3vw, 38px)/1.2 var(--font-display), sans-serif; letter-spacing: -.045em; }
+.epilogue__details summary::-webkit-details-marker { display: none; }
+.epilogue__details summary span { width: 32px; height: 32px; position: relative; flex: 0 0 32px; border: 1px solid var(--cream); border-radius: 50%; }
+.epilogue__details summary span::before, .epilogue__details summary span::after { content: ''; position: absolute; background: var(--cream); width: 12px; height: 2px; left: 9px; top: 14px; }
+.epilogue__details summary span::after { transform: rotate(90deg); }
+.epilogue__details[open] summary span::after { transform: rotate(0); }
+.epilogue__body { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px clamp(30px, 6vw, 90px); padding: 14px 0 34px; }
+.epilogue__body h3 { margin: 0 0 10px; font: 700 24px/1.15 var(--font-display), sans-serif; }
+.epilogue__body p { margin: 0; max-width: 65ch; font-size: 17px; line-height: 1.65; }
+.epilogue__signoff { margin: clamp(32px, 5vw, 75px) 0 0; font: 700 clamp(24px, 3.4vw, 52px)/1.15 var(--font-display), sans-serif; letter-spacing: -.05em; }
+.epilogue__signoff em { color: var(--orange); font-family: var(--font-serif), Georgia, serif; font-weight: 500; }
+
+/* Keep text and artwork in separate grid tracks at every width. */
+.hero-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(28px, 5vw, 80px); }
+.hero-copy { min-width: 0; }
+.hero h1 { font-size: clamp(54px, 7.3vw, 120px); line-height: .9; letter-spacing: -.075em; }
+.hero-art-wrap.hero-collage { width: 100%; margin: 0; transform: none; box-shadow: 8px 10px 0 rgb(23 23 23 / 25%); }
+.story-header-grid { gap: clamp(32px, 6vw, 90px); }
+.story-heading { min-width: 0; }
+.story-heading h1 { line-height: 1; letter-spacing: -.065em; overflow-wrap: break-word; }
+.editorial-card__copy { min-width: 0; }
+.editorial-card h3 { line-height: 1.12; }
+@media (max-width: 900px) {
+  .hero-grid { gap: 28px; }
+  .hero h1 { font-size: clamp(48px, 7.3vw, 72px); }
+}
+@media (max-width: 720px) {
+  .hero-grid { grid-template-columns: minmax(0, 1fr); gap: 30px; }
+  .hero h1 { font-size: clamp(48px, 14vw, 96px); }
+  .hero-art-wrap.hero-collage { width: 100%; margin: 0; transform: none; }
+  .epilogue__opening { grid-template-columns: minmax(0, 1fr) 70px; gap: 12px; }
+  .epilogue h2 { font-size: clamp(40px, 10vw, 72px); }
+  .epilogue__body { grid-template-columns: 1fr; }
+}
+@media (max-width: 420px) {
+  .epilogue__opening { grid-template-columns: 1fr; }
+  .epilogue__elephant { width: 80px; }
+}

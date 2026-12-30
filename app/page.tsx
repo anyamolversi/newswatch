@@ -94,15 +94,7 @@ export default async function HomePage() {
 
         <FramingLab />
 
-        <section className="closing-note" aria-labelledby="closing-title">
-          <div className="closing-note__inner">
-            <div className="closing-note__copy">
-              <h2 id="closing-title">Don’t take <em>our word for it.</em></h2>
-              <p>Question the headline. Check the source. Keep a human on the byline.</p>
-              <Link className="closing-note__signoff" href="#framing">Revisit the experiment <span>↗</span></Link>
-            </div>
-          </div>
-        </section>
+        <EditorialEpilogue />
       </main>
 
       <footer className="site-footer">
@@ -119,5 +111,56 @@ export default async function HomePage() {
         <span className="copyright">© 2026 BYLINE/BYTE</span>
       </footer>
     </div>
+  );
+}
+
+function EditorialEpilogue() {
+  return (
+    <section className="epilogue" aria-labelledby="epilogue-title">
+      <div className="epilogue__inner">
+        <div className="epilogue__opening">
+          <div>
+            <p className="epilogue__kicker">An editorial epilogue</p>
+            <h2 id="epilogue-title">The elephant in <em>the algorithm.</em></h2>
+          </div>
+          <svg className="epilogue__elephant" viewBox="0 0 240 200" aria-hidden="true" focusable="false">
+            <path d="M25 111C18 62 47 28 100 27c49-1 88 25 99 65l15 16c8 9 9 22 5 38l-8 29c-3 10-13 15-24 13l-13-3 3-14 12 2c5 1 9-2 10-7l5-25-20-10-14 10-4 38h-28l-4-35-43 1-7 34H57l-3-41-20-9-9-8Z" />
+            <path d="M151 62c-25-14-49 2-49 26 0 25 19 43 42 46 12-17 19-43 7-72ZM25 108 13 123l-3 14" />
+            <circle cx="179" cy="96" r="5" />
+          </svg>
+        </div>
+        <p className="epilogue__lead">We made a publication about the uneasy relationship between journalism and AI. AI helped us make it. The elephant has, admittedly, been in the room all along.</p>
+        <details className="epilogue__details">
+          <summary>How this was made <span aria-hidden="true" /></summary>
+          <div className="epilogue__body">
+            <div>
+              <h3>The human brief</h3>
+              <p>Anna set the visual direction recorded for this project, from the ultramarine and warm ivory palette to the bold type and editorial layouts. Orange marks the moments we wanted to draw the eye. The aim was a publication with a point of view, centred on AI and journalism.</p>
+            </div>
+            <div>
+              <h3>Building with Codex</h3>
+              <p>Codex helped turn the direction into a Next.js site through conversational development, often called vibe coding. We used it to revise the article layouts, headline experiment and receipt. Keystatic supports the content and Vercel hosts the site.</p>
+            </div>
+            <div>
+              <h3>Words and pictures</h3>
+              <p>Generative AI helped with article drafting and editing, and created the editorial illustrations. The illustrations are labelled and should not be read as documentary photographs. The extent of AI drafting varies by article and needs author confirmation.</p>
+            </div>
+            <div>
+              <h3>What changed along the way</h3>
+              <p>One prompt was “make infografics more stylish”. Another asked for an interactive section that was useful, engaging and dryly funny. The experiment became two rounds of pre-written headlines with source links and a receipt. Text also ran too close to images, so the layout now gives each its own space. These are highlights from the prompts and revisions.</p>
+            </div>
+            <div>
+              <h3>Checking the evidence</h3>
+              <p>The experiment links to the <a href="https://www.hepi.ac.uk/reports/student-generative-ai-survey-2026/">HEPI survey</a> and the <a href="https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary">IEA forecast</a>. Their figures were checked against those sources during development. Article pages link to sources where supplied. A complete independent fact-check of every article has not been documented. The authors should confirm the final checks and bylines before publication.</p>
+            </div>
+            <div>
+              <h3>The awkward bit</h3>
+              <p>AI can make a sentence sound assured long before it earns that confidence. Using it to explain its own risks makes disclosure, source checks and editorial responsibility especially important. A polished page is a poor substitute for evidence.</p>
+            </div>
+          </div>
+        </details>
+        <p className="epilogue__signoff">Made with AI. <em>Questioned by a human.</em></p>
+      </div>
+    </section>
   );
 }
