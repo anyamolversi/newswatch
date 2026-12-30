@@ -1,6 +1,11 @@
+import { StoryQuote } from "./story-quote";
 type StoryInsightsProps = { slug: string };
 
 export function StoryInsights({ slug }: StoryInsightsProps) {
+  return <><StoryQuote slug={slug} /><InsightContent slug={slug} /></>;
+}
+
+function InsightContent({ slug }: StoryInsightsProps) {
   if (slug === "the-entry-level-journalist-is-becoming-an-endangered-species") {
     return (<section className="story-insight" aria-labelledby="insight-heading"><p className="insight-kicker">BYLINE/BYTE · EDITORIAL COMPARISON</p><h2 id="insight-heading">What can be automated, and what still has to be learned?</h2><div className="insight-comparison"><article><span className="insight-number">01 / ROUTINE TASKS</span><h3>AI can speed up</h3><p>Transcription, translation, first-pass summaries and basic rewrites.</p></article><article><span className="insight-number">02 / REPORTING JUDGEMENT</span><h3>Journalists learn by doing</h3><p>Choosing what matters, questioning sources, checking claims and understanding a community.</p></article></div><p className="insight-caption">The first group can save time. The second is how a reporter learns what deserves that time.</p></section>);
   }
