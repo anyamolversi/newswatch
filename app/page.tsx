@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { FramingLab } from "@/components/framing-lab";
 import { StoryArtwork } from "@/components/story-artwork";
 import { reader } from "@/lib/reader";
 
@@ -41,7 +42,7 @@ export default async function HomePage() {
           </svg>
           <span className="brand-name">BYLINE<span>/</span>BYTE</span>
         </Link>
-        <Link className="header-cta" href="#stories">The five stories <span>↘</span></Link>
+        <Link className="header-cta" href="#stories">The stories <span>↘</span></Link>
       </header>
 
       <main id="main-content">
@@ -51,7 +52,10 @@ export default async function HomePage() {
               <p className="eyebrow"><span className="eyebrow-dot" /> AI AND JOURNALISM</p>
               <h1 id="hero-title">WHO GETS<br />TO EDIT<br /><em>THE AI?</em></h1>
               <p className="hero-deck">AI is changing the newsroom. The question is who gets heard, hired and trusted.</p>
-              <Link className="hero-link" href="#stories">Explore the stories <span aria-hidden="true">↘</span></Link>
+              <div className="hero-actions">
+                <Link className="hero-link" href="#stories">Explore the stories <span aria-hidden="true">↘</span></Link>
+                <Link className="hero-source-link" href="#framing">Try the experiment <span aria-hidden="true">→</span></Link>
+              </div>
             </div>
             <div className="hero-art-wrap"><StoryArtwork hero /></div>
           </div>
@@ -71,14 +75,14 @@ export default async function HomePage() {
           )}
         </section>
 
+        <FramingLab />
+
         <section className="closing-note" aria-labelledby="closing-title">
           <div className="closing-note__inner">
-            <p className="closing-note__label"><span aria-hidden="true">✳</span> A note from the desk</p>
             <div className="closing-note__copy">
-              <h2 id="closing-title">And yes, <em>we asked AI.</em></h2>
-              <p>Making a website about AI for an AI class was always going to be a slightly awkward interview.</p>
-              <p>We used AI to explore the brand, shape the copy, create illustrations and help build the site. We chose the stories and the direction, and we’re responsible for what you read here.</p>
-              <p className="closing-note__signoff">Anna &amp; Vilte <span>·</span> Byline/Byte</p>
+              <h2 id="closing-title">Don’t take <em>our word for it.</em></h2>
+              <p>Question the headline. Check the source. Keep a human on the byline.</p>
+              <Link className="closing-note__signoff" href="#framing">Revisit the experiment <span>↗</span></Link>
             </div>
           </div>
         </section>
