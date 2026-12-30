@@ -1,0 +1,39 @@
+name: Editorial desk refresh
+
+on:
+  schedule:
+    - cron: "35 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: editorial-desk
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Refresh source briefings and audit
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          test -n "$GEMINI_API_KEY" || { echo "Configure GEMINI_API_KEY to refresh AI output"; exit 1; }
+          python scripts/editorial_agent.py
+          python scripts/editor_audit.py --ai
+      - name: Save editorial cache
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content/editorial/newsroom.json content/editorial/audit.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh editorial desk caches"
+            git push
+          fi
