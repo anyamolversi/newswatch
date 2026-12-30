@@ -22,6 +22,6 @@ export default function Newsroom() {
       </article>)}
     </div>
     <p className="desk-note">Headlines belong to their original publishers. Briefings, when available, are machine-generated and require editorial review. The cached desk refreshes through GitHub Actions.</p>
-    <Link className="desk-back" href="/editors-desk">Visit the verification desk →</Link>
+    <Link className="desk-back" href="/editors-desk">Try the source challenge →</Link>
   </main>;
 }
