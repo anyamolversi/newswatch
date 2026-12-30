@@ -1,0 +1,1984 @@
+{
+  "mode": "rule-based triage",
+  "generated": "2026-12-30T19:00:55.418266+00:00",
+  "sources": {
+    "hepi": {
+      "name": "HEPI and Kortext, Student Generative Artificial Intelligence Survey 2026",
+      "url": "https://www.hepi.ac.uk/reports/student-generative-ai-survey-2026/",
+      "evidence": "The survey reports 95% using AI in at least one way, 94% using it for assessed work and 12% directly including generated text, up from 8% in 2025 and 3% in 2024."
+    },
+    "iea": {
+      "name": "IEA, Key Questions on Energy and AI",
+      "url": "https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary",
+      "evidence": "The IEA projects global data centre electricity use rising from 485 TWh in 2025 to 950 TWh in 2030. These totals include non-AI facilities."
+    },
+    "iea-update": {
+      "name": "IEA, data centre electricity update",
+      "url": "https://www.iea.org/news/data-centre-electricity-use-surged-in-2025-even-with-tightening-bottlenecks-driving-a-scramble-for-solutions",
+      "evidence": "The IEA reports data centre electricity consumption grew 17% in 2025."
+    },
+    "iea-water": {
+      "name": "IEA, Powering Artificial Intelligence",
+      "url": "https://www.iea.org/reports/powering-artificial-intelligence/executive-summary",
+      "evidence": "Nearly 40% of identified AI-focused data centre capacity is in areas with high or extremely high baseline water stress."
+    },
+    "mosaic": {
+      "name": "European Commission, MOSAIC",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/mosaic-paves-way-european-multilingual-information-space",
+      "evidence": "The EU-funded pilot delivered AI-powered transcription, translation and subtitling across eight languages, including Catalan, Slovenian and Estonian."
+    },
+    "review": {
+      "name": "Technologies, low-resource translation systematic review",
+      "url": "https://www.mdpi.com/2227-7080/14/8/518",
+      "evidence": "The systematic review selected 63 studies on neural machine translation and large language models for low-resource languages."
+    },
+    "ap": {
+      "name": "AP, standards around generative AI",
+      "url": "https://www.ap.org/the-definitive-source/behind-the-news/standards-around-generative-ai/",
+      "evidence": "AP describes editorial caution, checking original sources and reverse image search when assessing potentially generated material."
+    },
+    "ap-photo": {
+      "name": "AP, royal family photo withdrawal",
+      "url": "https://apnews.com/article/482fda64281b4a63ccf30364d96b2622",
+      "evidence": "AP and other agencies withdrew a palace-issued family photograph over concerns about digital manipulation in March 2024."
+    },
+    "ap-work": {
+      "name": "AP, updates to generative AI standards",
+      "url": "https://www.ap.org/the-definitive-source/behind-the-news/updates-to-generative-ai-standards/",
+      "evidence": "AP describes experiments with AI-suggested headlines reviewed by an editor."
+    }
+  },
+  "claims": [
+    {
+      "id": 0,
+      "story": "lost-in-translation-can-ai-save-the-worlds-smaller-languages",
+      "claim": "A person writes a question in English and receives an almost immediate translation into French, Spanish or German.",
+      "candidateSources": [
+        "review",
+        "mosaic"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 1,
+      "story": "lost-in-translation-can-ai-save-the-worlds-smaller-languages",
+      "claim": "The result might not be perfect, but it is usually good enough to understand the message.",
+      "candidateSources": [
+        "review",
+        "mosaic"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 2,
+      "story": "lost-in-translation-can-ai-save-the-worlds-smaller-languages",
+      "claim": "Now imagine doing the same thing in a language spoken by a relatively small community, with limited digital resources and little representation online.",
+      "candidateSources": [
+        "review",
+        "mosaic"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 3,
+      "story": "lost-in-translation-can-ai-save-the-worlds-smaller-languages",
+      "claim": "The experience can be considerably different.",
+      "candidateSources": [
+        "review",
+        "mosaic"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 4,
+      "story": "lost-in-translation-can-ai-save-the-worlds-smaller-languages",
+      "claim": "Artificial intelligence has made impressive progress in translation.",
+      "candidateSources": [
+        "review",
+        "mosaic"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 5,
+      "story": "lost-in-translation-can-ai-save-the-worlds-smaller-languages",
+      "claim": "Yet its capabilities are not distributed equally across the world's languages.",
+      "candidateSources": [
+        "review",
+        "mosaic"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 6,
+      "story": "lost-in-translation-can-ai-save-the-worlds-smaller-languages",
+      "claim": "The systems behind popular translation tools are trained on enormous collections of text, and languages with substantial digital presence naturally have an advantage.",
+      "candidateSources": [
+        "review",
+        "mosaic"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 7,
+      "story": "lost-in-translation-can-ai-save-the-worlds-smaller-languages",
+      "claim": "For languages with fewer available texts, the technology has less material to learn from.",
+      "candidateSources": [
+        "review",
+        "mosaic"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 8,
+      "story": "lost-in-translation-can-ai-save-the-worlds-smaller-languages",
+      "claim": "This creates a peculiar situation: AI is making the internet more accessible for some people while potentially leaving others further behind.",
+      "candidateSources": [
+        "review",
+        "mosaic"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 9,
+      "story": "lost-in-translation-can-ai-save-the-worlds-smaller-languages",
+      "claim": "English occupies an unusually powerful position in the digital world.",
+      "candidateSources": [
+        "review",
+        "mosaic"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 10,
+      "story": "lost-in-translation-can-ai-save-the-worlds-smaller-languages",
+      "claim": "It is widely represented in websites, academic publications, books and online discussions.",
+      "candidateSources": [
+        "review",
+        "mosaic"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 11,
+      "story": "lost-in-translation-can-ai-save-the-worlds-smaller-languages",
+      "claim": "That abundance of material matters when training language models.",
+      "candidateSources": [
+        "review",
+        "mosaic"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 12,
+      "story": "lost-in-translation-can-ai-save-the-worlds-smaller-languages",
+      "claim": "A systematic review published in the journal Technologies in August 2026 examined 63 studies on machine translation and large language models for languages with limited digital resources.",
+      "candidateSources": [
+        "review",
+        "mosaic"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 13,
+      "story": "lost-in-translation-can-ai-save-the-worlds-smaller-languages",
+      "claim": "The review found persistent problems with linguistic representation, cultural bias and the lack of reliable evaluation methods.",
+      "candidateSources": [
+        "review",
+        "mosaic"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 14,
+      "story": "lost-in-translation-can-ai-save-the-worlds-smaller-languages",
+      "claim": "It also found that languages with fewer resources tend to be assessed across fewer types of tasks than languages with more established digital representation.",
+      "candidateSources": [
+        "review",
+        "mosaic"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 15,
+      "story": "lost-in-translation-can-ai-save-the-worlds-smaller-languages",
+      "claim": "In other words, a system might perform reasonably well in a widely used language while struggling with a language that has fewer examples available during training.",
+      "candidateSources": [
+        "review",
+        "mosaic"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 16,
+      "story": "lost-in-translation-can-ai-save-the-worlds-smaller-languages",
+      "claim": "And translation is not simply about replacing one word with another.",
+      "candidateSources": [
+        "review",
+        "mosaic"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 17,
+      "story": "lost-in-translation-can-ai-save-the-worlds-smaller-languages",
+      "claim": "Languages carry cultural references, humour, regional expressions and historical context.",
+      "candidateSources": [
+        "review",
+        "mosaic"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 18,
+      "story": "lost-in-translation-can-ai-save-the-worlds-smaller-languages",
+      "claim": "A sentence can be grammatically correct while losing the meaning that made it worth translating in the first place.",
+      "candidateSources": [
+        "review",
+        "mosaic"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 19,
+      "story": "lost-in-translation-can-ai-save-the-worlds-smaller-languages",
+      "claim": "There are, however, initiatives trying to address this imbalance.",
+      "candidateSources": [
+        "review",
+        "mosaic"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 20,
+      "story": "lost-in-translation-can-ai-save-the-worlds-smaller-languages",
+      "claim": "In July 2026, the European Commission presented the results of MOSAIC, an EU-funded pilot project designed to help media organisations share content across language borders.",
+      "candidateSources": [
+        "review",
+        "mosaic"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 21,
+      "story": "lost-in-translation-can-ai-save-the-worlds-smaller-languages",
+      "claim": "The project developed AI-supported transcription, translation and subtitling across eight languages, including Catalan, Slovenian and Estonian.",
+      "candidateSources": [
+        "review",
+        "mosaic"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 22,
+      "story": "lost-in-translation-can-ai-save-the-worlds-smaller-languages",
+      "claim": "Its aim was to allow media organisations to make their reporting accessible to audiences beyond their own linguistic markets.",
+      "candidateSources": [
+        "review",
+        "mosaic"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 23,
+      "story": "lost-in-translation-can-ai-save-the-worlds-smaller-languages",
+      "claim": "Consider what this could mean for European journalism.",
+      "candidateSources": [
+        "review",
+        "mosaic"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 24,
+      "story": "lost-in-translation-can-ai-save-the-worlds-smaller-languages",
+      "claim": "An investigative documentary produced in Slovenia could become accessible to viewers in another country.",
+      "candidateSources": [
+        "review",
+        "mosaic"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 25,
+      "story": "lost-in-translation-can-ai-save-the-worlds-smaller-languages",
+      "claim": "A regional news report could reach an audience that would otherwise never encounter it.",
+      "candidateSources": [
+        "review",
+        "mosaic"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 26,
+      "story": "lost-in-translation-can-ai-save-the-worlds-smaller-languages",
+      "claim": "Smaller media organisations could potentially distribute their work without having to build expensive translation departments.",
+      "candidateSources": [
+        "review",
+        "mosaic"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 27,
+      "story": "lost-in-translation-can-ai-save-the-worlds-smaller-languages",
+      "claim": "The project also emphasised that participating media organisations should retain ownership and control over their content.",
+      "candidateSources": [
+        "review",
+        "mosaic"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 28,
+      "story": "lost-in-translation-can-ai-save-the-worlds-smaller-languages",
+      "claim": "Making journalism available across borders should not require publications to surrender control of the work they produce.",
+      "candidateSources": [
+        "review",
+        "mosaic"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 29,
+      "story": "lost-in-translation-can-ai-save-the-worlds-smaller-languages",
+      "claim": "Still, making a language easier to translate does not automatically guarantee its survival.",
+      "candidateSources": [
+        "review",
+        "mosaic"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 30,
+      "story": "lost-in-translation-can-ai-save-the-worlds-smaller-languages",
+      "claim": "A language is sustained through everyday use: conversations between generations, literature, education, music and cultural traditions.",
+      "candidateSources": [
+        "review",
+        "mosaic"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 31,
+      "story": "lost-in-translation-can-ai-save-the-worlds-smaller-languages",
+      "claim": "A translation tool cannot replace these things.",
+      "candidateSources": [
+        "review",
+        "mosaic"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 32,
+      "story": "lost-in-translation-can-ai-save-the-worlds-smaller-languages",
+      "claim": "There is also a question of who decides whether an AI-generated translation is accurate.",
+      "candidateSources": [
+        "review",
+        "mosaic"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 33,
+      "story": "lost-in-translation-can-ai-save-the-worlds-smaller-languages",
+      "claim": "For languages with fewer available resources, there may be fewer qualified reviewers and fewer reliable tools for checking the result.",
+      "candidateSources": [
+        "review",
+        "mosaic"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 34,
+      "story": "lost-in-translation-can-ai-save-the-worlds-smaller-languages",
+      "claim": "The technology can make a text accessible while simultaneously introducing mistakes that are difficult for an outside reader to recognise.",
+      "candidateSources": [
+        "review",
+        "mosaic"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 35,
+      "story": "lost-in-translation-can-ai-save-the-worlds-smaller-languages",
+      "claim": "This is particularly important for minority communities, where language is often closely connected to cultural identity and collective memory.",
+      "candidateSources": [
+        "review",
+        "mosaic"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 36,
+      "story": "lost-in-translation-can-ai-save-the-worlds-smaller-languages",
+      "claim": "The development of multilingual AI is often presented as a technical achievement.",
+      "candidateSources": [
+        "review",
+        "mosaic"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 37,
+      "story": "lost-in-translation-can-ai-save-the-worlds-smaller-languages",
+      "claim": "It is also a question of representation.",
+      "candidateSources": [
+        "review",
+        "mosaic"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 38,
+      "story": "lost-in-translation-can-ai-save-the-worlds-smaller-languages",
+      "claim": "If technology is trained primarily on the languages and cultural material that dominate the internet, it risks reproducing existing inequalities in a new form.",
+      "candidateSources": [
+        "review",
+        "mosaic"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 39,
+      "story": "lost-in-translation-can-ai-save-the-worlds-smaller-languages",
+      "claim": "The challenge is not simply teaching machines to translate more languages.",
+      "candidateSources": [
+        "review",
+        "mosaic"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 40,
+      "story": "lost-in-translation-can-ai-save-the-worlds-smaller-languages",
+      "claim": "It is ensuring that smaller linguistic communities have a say in how their languages are represented, interpreted and used.",
+      "candidateSources": [
+        "review",
+        "mosaic"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 41,
+      "story": "lost-in-translation-can-ai-save-the-worlds-smaller-languages",
+      "claim": "AI could become a valuable tool for making regional journalism, literature and cultural material accessible to wider audiences.",
+      "candidateSources": [
+        "review",
+        "mosaic"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 42,
+      "story": "lost-in-translation-can-ai-save-the-worlds-smaller-languages",
+      "claim": "But the responsibility for preserving linguistic diversity cannot be delegated to technology.",
+      "candidateSources": [
+        "review",
+        "mosaic"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 43,
+      "story": "lost-in-translation-can-ai-save-the-worlds-smaller-languages",
+      "claim": "A language does not disappear because a computer cannot translate it.",
+      "candidateSources": [
+        "review",
+        "mosaic"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 44,
+      "story": "lost-in-translation-can-ai-save-the-worlds-smaller-languages",
+      "claim": "But when digital tools repeatedly fail to recognise it, the people who speak it are reminded of how little space their language occupies in the modern information landscape.",
+      "candidateSources": [
+        "review",
+        "mosaic"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 45,
+      "story": "seeing-is-no-longer-believing-the-crisis-of-visual-evidence",
+      "claim": "A photograph used to be worth a thousand words.",
+      "candidateSources": [
+        "ap",
+        "ap-photo"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 46,
+      "story": "seeing-is-no-longer-believing-the-crisis-of-visual-evidence",
+      "claim": "Now, it might be worth a thousand questions.",
+      "candidateSources": [
+        "ap",
+        "ap-photo"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 47,
+      "story": "seeing-is-no-longer-believing-the-crisis-of-visual-evidence",
+      "claim": "Images can travel across social media within minutes.",
+      "candidateSources": [
+        "ap",
+        "ap-photo"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 48,
+      "story": "seeing-is-no-longer-believing-the-crisis-of-visual-evidence",
+      "claim": "For journalists, visual material has always been an important part of documenting events, particularly during conflicts and political crises.",
+      "candidateSources": [
+        "ap",
+        "ap-photo"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 49,
+      "story": "seeing-is-no-longer-believing-the-crisis-of-visual-evidence",
+      "claim": "But artificial intelligence has forever changed the relationship between images and reality.",
+      "candidateSources": [
+        "ap",
+        "ap-photo"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 50,
+      "story": "seeing-is-no-longer-believing-the-crisis-of-visual-evidence",
+      "claim": "Generative AI tools can now produce convincing photographs of events that never happened, manipulate existing footage and create synthetic videos featuring people saying things they never said.",
+      "candidateSources": [
+        "ap",
+        "ap-photo"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 51,
+      "story": "seeing-is-no-longer-believing-the-crisis-of-visual-evidence",
+      "claim": "The technology is becoming more accessible, while the difference between authentic and fabricated material is becoming increasingly difficult to recognise.",
+      "candidateSources": [
+        "ap",
+        "ap-photo"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 52,
+      "story": "seeing-is-no-longer-believing-the-crisis-of-visual-evidence",
+      "claim": "The problem is no longer limited to obviously manipulated images.",
+      "candidateSources": [
+        "ap",
+        "ap-photo"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 53,
+      "story": "seeing-is-no-longer-believing-the-crisis-of-visual-evidence",
+      "claim": "Some synthetic visuals are realistic enough to circulate before anyone questions their origin.",
+      "candidateSources": [
+        "ap",
+        "ap-photo"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 54,
+      "story": "seeing-is-no-longer-believing-the-crisis-of-visual-evidence",
+      "claim": "The consequences for journalism are particularly serious during breaking news situations.",
+      "candidateSources": [
+        "ap",
+        "ap-photo"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 55,
+      "story": "seeing-is-no-longer-believing-the-crisis-of-visual-evidence",
+      "claim": "When an important event unfolds, journalists often receive photographs and videos from eyewitnesses, social media users and local sources.",
+      "candidateSources": [
+        "ap",
+        "ap-photo"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 56,
+      "story": "seeing-is-no-longer-believing-the-crisis-of-visual-evidence",
+      "claim": "These materials can help establish what happened before professional reporters arrive.",
+      "candidateSources": [
+        "ap",
+        "ap-photo"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 57,
+      "story": "seeing-is-no-longer-believing-the-crisis-of-visual-evidence",
+      "claim": "However, an image's apparent authenticity does not guarantee its accuracy.",
+      "candidateSources": [
+        "ap",
+        "ap-photo"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 58,
+      "story": "seeing-is-no-longer-believing-the-crisis-of-visual-evidence",
+      "claim": "A photograph might be genuine but presented with a misleading caption.",
+      "candidateSources": [
+        "ap",
+        "ap-photo"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 59,
+      "story": "seeing-is-no-longer-believing-the-crisis-of-visual-evidence",
+      "claim": "An old video might be circulated as footage of a recent event.",
+      "candidateSources": [
+        "ap",
+        "ap-photo"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 60,
+      "story": "seeing-is-no-longer-believing-the-crisis-of-visual-evidence",
+      "claim": "An AI-generated image might be shared as documentary evidence.",
+      "candidateSources": [
+        "ap",
+        "ap-photo"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 61,
+      "story": "seeing-is-no-longer-believing-the-crisis-of-visual-evidence",
+      "claim": "Each situation requires a different verification process.",
+      "candidateSources": [
+        "ap",
+        "ap-photo"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 62,
+      "story": "seeing-is-no-longer-believing-the-crisis-of-visual-evidence",
+      "claim": "Journalists must increasingly examine where an image first appeared, whether its context can be independently established and whether other reliable sources support the claims attached to it.",
+      "candidateSources": [
+        "ap",
+        "ap-photo"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 63,
+      "story": "seeing-is-no-longer-believing-the-crisis-of-visual-evidence",
+      "claim": "Despite the sophistication of modern AI tools, some of the most important verification techniques remain surprisingly traditional.",
+      "candidateSources": [
+        "ap",
+        "ap-photo"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 64,
+      "story": "seeing-is-no-longer-believing-the-crisis-of-visual-evidence",
+      "claim": "Reverse image searches can reveal whether a photograph appeared online years before the event it supposedly documents.",
+      "candidateSources": [
+        "ap",
+        "ap-photo"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 65,
+      "story": "seeing-is-no-longer-believing-the-crisis-of-visual-evidence",
+      "claim": "Geolocation can help establish whether the surroundings match the claimed location.",
+      "candidateSources": [
+        "ap",
+        "ap-photo"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 66,
+      "story": "seeing-is-no-longer-believing-the-crisis-of-visual-evidence",
+      "claim": "Weather conditions, architecture and visible landmarks can provide additional clues.",
+      "candidateSources": [
+        "ap",
+        "ap-photo"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 67,
+      "story": "seeing-is-no-longer-believing-the-crisis-of-visual-evidence",
+      "claim": "There are also technical tools designed to detect manipulated media, although no automated detector can guarantee a definitive answer in every situation.",
+      "candidateSources": [
+        "ap",
+        "ap-photo"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 68,
+      "story": "seeing-is-no-longer-believing-the-crisis-of-visual-evidence",
+      "claim": "The temptation is to find another AI tool that can identify AI-generated content.",
+      "candidateSources": [
+        "ap",
+        "ap-photo"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 69,
+      "story": "seeing-is-no-longer-believing-the-crisis-of-visual-evidence",
+      "claim": "But relying entirely on automated detection creates a new problem: journalists would be asking one imperfect technology to judge another.",
+      "candidateSources": [
+        "ap",
+        "ap-photo"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 70,
+      "story": "seeing-is-no-longer-believing-the-crisis-of-visual-evidence",
+      "claim": "Verification still requires human judgement, contextual knowledge and independent evidence.",
+      "candidateSources": [
+        "ap",
+        "ap-photo"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 71,
+      "story": "seeing-is-no-longer-believing-the-crisis-of-visual-evidence",
+      "claim": "Perhaps the greatest danger is not that audiences will believe every fabricated image.",
+      "candidateSources": [
+        "ap",
+        "ap-photo"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 72,
+      "story": "seeing-is-no-longer-believing-the-crisis-of-visual-evidence",
+      "claim": "It is that they will eventually stop believing authentic ones.",
+      "candidateSources": [
+        "ap",
+        "ap-photo"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 73,
+      "story": "seeing-is-no-longer-believing-the-crisis-of-visual-evidence",
+      "claim": "When synthetic media becomes common, almost any photograph can be dismissed as artificial.",
+      "candidateSources": [
+        "ap",
+        "ap-photo"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 74,
+      "story": "seeing-is-no-longer-believing-the-crisis-of-visual-evidence",
+      "claim": "Politicians, public figures and institutions can exploit this uncertainty by questioning genuine evidence simply because it is inconvenient.",
+      "candidateSources": [
+        "ap",
+        "ap-photo"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 75,
+      "story": "seeing-is-no-longer-believing-the-crisis-of-visual-evidence",
+      "claim": "This phenomenon is sometimes described as the liar's dividend: the ability to dismiss authentic material by claiming that it has been manipulated or generated by AI.",
+      "candidateSources": [
+        "ap",
+        "ap-photo"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 76,
+      "story": "seeing-is-no-longer-believing-the-crisis-of-visual-evidence",
+      "claim": "For journalism, this creates an uncomfortable paradox.",
+      "candidateSources": [
+        "ap",
+        "ap-photo"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 77,
+      "story": "seeing-is-no-longer-believing-the-crisis-of-visual-evidence",
+      "claim": "The easier it becomes to manufacture convincing evidence, the more difficult it becomes to establish trust in genuine documentation.",
+      "candidateSources": [
+        "ap",
+        "ap-photo"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 78,
+      "story": "seeing-is-no-longer-believing-the-crisis-of-visual-evidence",
+      "claim": "The answer is unlikely to be a world without photographs or videos.",
+      "candidateSources": [
+        "ap",
+        "ap-photo"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 79,
+      "story": "seeing-is-no-longer-believing-the-crisis-of-visual-evidence",
+      "claim": "Visual journalism remains essential, particularly when documenting events that would otherwise receive little attention.",
+      "candidateSources": [
+        "ap",
+        "ap-photo"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 80,
+      "story": "seeing-is-no-longer-believing-the-crisis-of-visual-evidence",
+      "claim": "Instead, news organisations may need to become more transparent about how visual material is obtained, checked and presented.",
+      "candidateSources": [
+        "ap",
+        "ap-photo"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 81,
+      "story": "seeing-is-no-longer-believing-the-crisis-of-visual-evidence",
+      "claim": "Readers should know not only what an image supposedly depicts, but also why journalists believe it is authentic.",
+      "candidateSources": [
+        "ap",
+        "ap-photo"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 82,
+      "story": "seeing-is-no-longer-believing-the-crisis-of-visual-evidence",
+      "claim": "The photograph is not dead as evidence.",
+      "candidateSources": [
+        "ap",
+        "ap-photo"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 83,
+      "story": "seeing-is-no-longer-believing-the-crisis-of-visual-evidence",
+      "claim": "But the assumption that seeing something means believing it might be.",
+      "candidateSources": [
+        "ap",
+        "ap-photo"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 84,
+      "story": "seeing-is-no-longer-believing-the-crisis-of-visual-evidence",
+      "claim": "And in an era when almost anything can be made to look real, the journalist's most important question may no longer be simply what happened?",
+      "candidateSources": [
+        "ap",
+        "ap-photo"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 85,
+      "story": "the-entry-level-journalist-is-becoming-an-endangered-species",
+      "claim": "Usually, it is not with a major investigation or an exclusive interview.",
+      "candidateSources": [
+        "ap-work"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 86,
+      "story": "the-entry-level-journalist-is-becoming-an-endangered-species",
+      "claim": "It is with the less glamorous assignments: transcribing recordings, checking names, summarising reports and rewriting short news updates.",
+      "candidateSources": [
+        "ap-work"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 87,
+      "story": "the-entry-level-journalist-is-becoming-an-endangered-species",
+      "claim": "But they teach young journalists how to recognise relevant information, question sources and understand the rhythm of a newsroom.",
+      "candidateSources": [
+        "ap-work"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 88,
+      "story": "the-entry-level-journalist-is-becoming-an-endangered-species",
+      "claim": "Now, artificial intelligence can do many of them in seconds.",
+      "candidateSources": [
+        "ap-work"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 89,
+      "story": "the-entry-level-journalist-is-becoming-an-endangered-species",
+      "claim": "News organisations are increasingly experimenting with AI-powered tools to automate routine editorial work.",
+      "candidateSources": [
+        "ap-work"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 90,
+      "story": "the-entry-level-journalist-is-becoming-an-endangered-species",
+      "claim": "Transcription, translation, summarisation and even the production of basic news content are becoming part of automated workflows.",
+      "candidateSources": [
+        "ap-work"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 91,
+      "story": "the-entry-level-journalist-is-becoming-an-endangered-species",
+      "claim": "For experienced reporters, this can mean more time for complex investigations and original reporting.",
+      "candidateSources": [
+        "ap-work"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 92,
+      "story": "the-entry-level-journalist-is-becoming-an-endangered-species",
+      "claim": "For aspiring journalists, however, the transformation raises an uncomfortable question: what happens when the jobs designed to introduce people to the profession begin disappearing?",
+      "candidateSources": [
+        "ap-work"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 93,
+      "story": "the-entry-level-journalist-is-becoming-an-endangered-species",
+      "claim": "The traditional newsroom apprenticeship has never been particularly glamorous.",
+      "candidateSources": [
+        "ap-work"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 94,
+      "story": "the-entry-level-journalist-is-becoming-an-endangered-species",
+      "claim": "Junior reporters learn by covering local events, making phone calls, checking documents and occasionally getting things wrong.",
+      "candidateSources": [
+        "ap-work"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 95,
+      "story": "the-entry-level-journalist-is-becoming-an-endangered-species",
+      "claim": "But these experiences build something that cannot easily be automated: editorial judgement.",
+      "candidateSources": [
+        "ap-work"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 96,
+      "story": "the-entry-level-journalist-is-becoming-an-endangered-species",
+      "claim": "Knowing how to summarise a document is useful.",
+      "candidateSources": [
+        "ap-work"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 97,
+      "story": "the-entry-level-journalist-is-becoming-an-endangered-species",
+      "claim": "Knowing which detail deserves attention is a different skill entirely.",
+      "candidateSources": [
+        "ap-work"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 98,
+      "story": "the-entry-level-journalist-is-becoming-an-endangered-species",
+      "claim": "AI can extract information from hundreds of pages, but it does not necessarily understand why a particular sentence might matter to a community or reveal a larger social problem.",
+      "candidateSources": [
+        "ap-work"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 99,
+      "story": "the-entry-level-journalist-is-becoming-an-endangered-species",
+      "claim": "The concern is not simply that artificial intelligence might replace entry-level employees.",
+      "candidateSources": [
+        "ap-work"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 100,
+      "story": "the-entry-level-journalist-is-becoming-an-endangered-species",
+      "claim": "It is that newsrooms could gradually lose the environments in which young journalists develop their professional instincts.",
+      "candidateSources": [
+        "ap-work"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 101,
+      "story": "the-entry-level-journalist-is-becoming-an-endangered-species",
+      "claim": "The financial incentives are difficult to ignore.",
+      "candidateSources": [
+        "ap-work"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 102,
+      "story": "the-entry-level-journalist-is-becoming-an-endangered-species",
+      "claim": "Media organisations operate under constant pressure to reduce costs, publish faster and attract audiences in an increasingly competitive digital environment.",
+      "candidateSources": [
+        "ap-work"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 103,
+      "story": "the-entry-level-journalist-is-becoming-an-endangered-species",
+      "claim": "Tasks that once required hours of human work can now be completed almost instantly.",
+      "candidateSources": [
+        "ap-work"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 104,
+      "story": "the-entry-level-journalist-is-becoming-an-endangered-species",
+      "claim": "Yet greater efficiency does not automatically produce better journalism.",
+      "candidateSources": [
+        "ap-work"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 105,
+      "story": "the-entry-level-journalist-is-becoming-an-endangered-species",
+      "claim": "If journalists are expected to publish more stories in less time, the technology might simply accelerate an already demanding production cycle.",
+      "candidateSources": [
+        "ap-work"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 106,
+      "story": "the-entry-level-journalist-is-becoming-an-endangered-species",
+      "claim": "There is also a risk that smaller newsrooms, already struggling with limited resources, become increasingly dependent on automated content rather than investing in new reporters.",
+      "candidateSources": [
+        "ap-work"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 107,
+      "story": "the-entry-level-journalist-is-becoming-an-endangered-species",
+      "claim": "None of this means that journalism students should prepare for an inevitable professional extinction.",
+      "candidateSources": [
+        "ap-work"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 108,
+      "story": "the-entry-level-journalist-is-becoming-an-endangered-species",
+      "claim": "Instead, the profession may be entering a period in which the skills expected from young reporters are changing.",
+      "candidateSources": [
+        "ap-work"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 109,
+      "story": "the-entry-level-journalist-is-becoming-an-endangered-species",
+      "claim": "Understanding AI, recognising its limitations and knowing when not to use it could become as important as traditional reporting techniques.",
+      "candidateSources": [
+        "ap-work"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 110,
+      "story": "the-entry-level-journalist-is-becoming-an-endangered-species",
+      "claim": "But technical literacy should complement journalism, not replace its foundations.",
+      "candidateSources": [
+        "ap-work"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 111,
+      "story": "the-entry-level-journalist-is-becoming-an-endangered-species",
+      "claim": "The ability to conduct an interview, challenge an official statement, recognise a misleading narrative and build trust with a source remains essential.",
+      "candidateSources": [
+        "ap-work"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 112,
+      "story": "the-entry-level-journalist-is-becoming-an-endangered-species",
+      "claim": "In fact, these skills might become even more valuable as the volume of automatically generated information increases.",
+      "candidateSources": [
+        "ap-work"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 113,
+      "story": "the-entry-level-journalist-is-becoming-an-endangered-species",
+      "claim": "The future newsroom will probably look different from the one previous generations entered.",
+      "candidateSources": [
+        "ap-work"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 114,
+      "story": "the-entry-level-journalist-is-becoming-an-endangered-species",
+      "claim": "The challenge for media organisations is to ensure that it still has room for beginners.",
+      "candidateSources": [
+        "ap-work"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 115,
+      "story": "the-entry-level-journalist-is-becoming-an-endangered-species",
+      "claim": "After all, today's inexperienced reporter is tomorrow's investigative journalist.",
+      "candidateSources": [
+        "ap-work"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 116,
+      "story": "the-entry-level-journalist-is-becoming-an-endangered-species",
+      "claim": "And no algorithm can build that career on someone's behalf.",
+      "candidateSources": [
+        "ap-work"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 117,
+      "story": "the-environmental-cost-of-asking-ai-a-question",
+      "claim": "A chatbot does not look particularly demanding.",
+      "candidateSources": [
+        "iea-update",
+        "iea",
+        "iea-water"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 118,
+      "story": "the-environmental-cost-of-asking-ai-a-question",
+      "claim": "You type a question, wait a few seconds and receive an answer.",
+      "candidateSources": [
+        "iea-update",
+        "iea",
+        "iea-water"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 119,
+      "story": "the-environmental-cost-of-asking-ai-a-question",
+      "claim": "There is no engine running in front of you, no visible machinery and certainly no smoke coming out of your laptop.",
+      "candidateSources": [
+        "iea-update",
+        "iea",
+        "iea-water"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 120,
+      "story": "the-environmental-cost-of-asking-ai-a-question",
+      "claim": "But somewhere, in a building that might be thousands of kilometres away, a server is processing that request.",
+      "candidateSources": [
+        "iea-update",
+        "iea",
+        "iea-water"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 121,
+      "story": "the-environmental-cost-of-asking-ai-a-question",
+      "claim": "As artificial intelligence becomes part of everyday life, the infrastructure supporting it is expanding at an extraordinary rate.",
+      "candidateSources": [
+        "iea-update",
+        "iea",
+        "iea-water"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 122,
+      "story": "the-environmental-cost-of-asking-ai-a-question",
+      "claim": "Data centres, enormous facilities filled with computing equipment, have become one of the most important parts of the global technology industry.",
+      "candidateSources": [
+        "iea-update",
+        "iea",
+        "iea-water"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 123,
+      "story": "the-environmental-cost-of-asking-ai-a-question",
+      "claim": "And they require something rather ordinary to function: electricity.",
+      "candidateSources": [
+        "iea-update",
+        "iea",
+        "iea-water"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 124,
+      "story": "the-environmental-cost-of-asking-ai-a-question",
+      "claim": "According to the International Energy Agency (IEA), electricity consumption from data centres increased by 17% in 2025.",
+      "candidateSources": [
+        "iea-update",
+        "iea",
+        "iea-water"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 125,
+      "story": "the-environmental-cost-of-asking-ai-a-question",
+      "claim": "AI-focused data centres experienced even faster growth.",
+      "candidateSources": [
+        "iea-update",
+        "iea",
+        "iea-water"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 126,
+      "story": "the-environmental-cost-of-asking-ai-a-question",
+      "claim": "The organisation expects overall data centre electricity consumption to double by 2030, with consumption from AI-focused facilities projected to triple.",
+      "candidateSources": [
+        "iea-update",
+        "iea",
+        "iea-water"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 127,
+      "story": "the-environmental-cost-of-asking-ai-a-question",
+      "claim": "These figures come from the IEA's 2025 data-centre electricity update.",
+      "candidateSources": [
+        "iea-update",
+        "iea",
+        "iea-water"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 128,
+      "story": "the-environmental-cost-of-asking-ai-a-question",
+      "claim": "The numbers reveal a side of artificial intelligence that rarely appears in conversations about productivity and innovation.",
+      "candidateSources": [
+        "iea-update",
+        "iea",
+        "iea-water"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 129,
+      "story": "the-environmental-cost-of-asking-ai-a-question",
+      "claim": "Data centres are not particularly mysterious facilities.",
+      "candidateSources": [
+        "iea-update",
+        "iea",
+        "iea-water"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 130,
+      "story": "the-environmental-cost-of-asking-ai-a-question",
+      "claim": "They contain rows of servers, networking equipment and cooling systems that keep everything running.",
+      "candidateSources": [
+        "iea-update",
+        "iea",
+        "iea-water"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 131,
+      "story": "the-environmental-cost-of-asking-ai-a-question",
+      "claim": "AI models require substantial computing resources, particularly during training and when responding to millions of simultaneous requests.",
+      "candidateSources": [
+        "iea-update",
+        "iea",
+        "iea-water"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 132,
+      "story": "the-environmental-cost-of-asking-ai-a-question",
+      "claim": "As companies compete to develop more powerful systems, demand for computing infrastructure continues to grow.",
+      "candidateSources": [
+        "iea-update",
+        "iea",
+        "iea-water"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 133,
+      "story": "the-environmental-cost-of-asking-ai-a-question",
+      "claim": "Electricity is only part of the equation.",
+      "candidateSources": [
+        "iea-update",
+        "iea",
+        "iea-water"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 134,
+      "story": "the-environmental-cost-of-asking-ai-a-question",
+      "claim": "Data centres also require cooling, and some cooling systems consume significant quantities of water.",
+      "candidateSources": [
+        "iea-update",
+        "iea",
+        "iea-water"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 135,
+      "story": "the-environmental-cost-of-asking-ai-a-question",
+      "claim": "The impact depends on the technology used, the local climate and the way electricity is generated.",
+      "candidateSources": [
+        "iea-update",
+        "iea",
+        "iea-water"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 136,
+      "story": "the-environmental-cost-of-asking-ai-a-question",
+      "claim": "The IEA's 2026 analysis identifies water stress as a particular concern: nearly 40% of identified AI-focused data-centre capacity is located in areas already experiencing high or extremely high baseline water stress, according to its Powering Artificial Intelligence report.",
+      "candidateSources": [
+        "iea-update",
+        "iea",
+        "iea-water"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 137,
+      "story": "the-environmental-cost-of-asking-ai-a-question",
+      "claim": "That creates an uncomfortable contradiction.",
+      "candidateSources": [
+        "iea-update",
+        "iea",
+        "iea-water"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 138,
+      "story": "the-environmental-cost-of-asking-ai-a-question",
+      "claim": "Technology companies are developing increasingly sophisticated digital products while depending on physical resources that are already under pressure in certain regions.",
+      "candidateSources": [
+        "iea-update",
+        "iea",
+        "iea-water"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 139,
+      "story": "the-environmental-cost-of-asking-ai-a-question",
+      "claim": "There is an argument that newer AI systems are becoming more efficient.",
+      "candidateSources": [
+        "iea-update",
+        "iea",
+        "iea-water"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 140,
+      "story": "the-environmental-cost-of-asking-ai-a-question",
+      "claim": "The amount of computing required for individual tasks can decline as hardware and software improve.",
+      "candidateSources": [
+        "iea-update",
+        "iea",
+        "iea-water"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 141,
+      "story": "the-environmental-cost-of-asking-ai-a-question",
+      "claim": "However, efficiency does not automatically mean lower overall consumption.",
+      "candidateSources": [
+        "iea-update",
+        "iea",
+        "iea-water"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 142,
+      "story": "the-environmental-cost-of-asking-ai-a-question",
+      "claim": "When a technology becomes cheaper and easier to use, people tend to use it more frequently.",
+      "candidateSources": [
+        "iea-update",
+        "iea",
+        "iea-water"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 143,
+      "story": "the-environmental-cost-of-asking-ai-a-question",
+      "claim": "AI is moving into search engines, office software, smartphones and customer services.",
+      "candidateSources": [
+        "iea-update",
+        "iea",
+        "iea-water"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 144,
+      "story": "the-environmental-cost-of-asking-ai-a-question",
+      "claim": "The number of potential applications is expanding far beyond the original chatbot experience.",
+      "candidateSources": [
+        "iea-update",
+        "iea",
+        "iea-water"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 145,
+      "story": "the-environmental-cost-of-asking-ai-a-question",
+      "claim": "The result is a complicated relationship between efficiency and demand.",
+      "candidateSources": [
+        "iea-update",
+        "iea",
+        "iea-water"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 146,
+      "story": "the-environmental-cost-of-asking-ai-a-question",
+      "claim": "A more efficient system can still contribute to greater total electricity consumption if its use grows quickly enough.",
+      "candidateSources": [
+        "iea-update",
+        "iea",
+        "iea-water"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 147,
+      "story": "the-environmental-cost-of-asking-ai-a-question",
+      "claim": "The environmental debate also has a local dimension.",
+      "candidateSources": [
+        "iea-update",
+        "iea",
+        "iea-water"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 148,
+      "story": "the-environmental-cost-of-asking-ai-a-question",
+      "claim": "A new data centre can bring investment, infrastructure and employment to a region.",
+      "candidateSources": [
+        "iea-update",
+        "iea",
+        "iea-water"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 149,
+      "story": "the-environmental-cost-of-asking-ai-a-question",
+      "claim": "It can also place additional pressure on electricity networks and water resources.",
+      "candidateSources": [
+        "iea-update",
+        "iea",
+        "iea-water"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 150,
+      "story": "the-environmental-cost-of-asking-ai-a-question",
+      "claim": "Communities hosting these facilities may reasonably ask who pays for the necessary infrastructure, whether local resources are sufficient and how much of the economic benefit stays in the area.",
+      "candidateSources": [
+        "iea-update",
+        "iea",
+        "iea-water"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 151,
+      "story": "the-environmental-cost-of-asking-ai-a-question",
+      "claim": "These are questions that cannot be answered by technology companies alone.",
+      "candidateSources": [
+        "iea-update",
+        "iea",
+        "iea-water"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 152,
+      "story": "the-environmental-cost-of-asking-ai-a-question",
+      "claim": "Governments, regulators and local authorities have a role in determining how the expansion is managed.",
+      "candidateSources": [
+        "iea-update",
+        "iea",
+        "iea-water"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 153,
+      "story": "the-environmental-cost-of-asking-ai-a-question",
+      "claim": "Artificial intelligence is frequently described as an industry without physical limits.",
+      "candidateSources": [
+        "iea-update",
+        "iea",
+        "iea-water"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 154,
+      "story": "the-environmental-cost-of-asking-ai-a-question",
+      "claim": "Its infrastructure suggests otherwise.",
+      "candidateSources": [
+        "iea-update",
+        "iea",
+        "iea-water"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 155,
+      "story": "the-environmental-cost-of-asking-ai-a-question",
+      "claim": "The next time an AI tool produces an answer in seconds, it is worth remembering that the process does not happen in an abstract digital space.",
+      "candidateSources": [
+        "iea-update",
+        "iea",
+        "iea-water"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 156,
+      "story": "the-environmental-cost-of-asking-ai-a-question",
+      "claim": "It happens somewhere, using real resources, in a building that needs to be powered and cooled.",
+      "candidateSources": [
+        "iea-update",
+        "iea",
+        "iea-water"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 157,
+      "story": "the-environmental-cost-of-asking-ai-a-question",
+      "claim": "The cloud, it turns out, has a rather substantial electricity bill.",
+      "candidateSources": [
+        "iea-update",
+        "iea",
+        "iea-water"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 158,
+      "story": "the-university-assignment-is-no-longer-what-it-used-to-be",
+      "claim": "There is a particular kind of panic that comes with submitting an assignment these days.",
+      "candidateSources": [
+        "hepi"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 159,
+      "story": "the-university-assignment-is-no-longer-what-it-used-to-be",
+      "claim": "Not necessarily because the work is unfinished, but because someone might decide that it looks as though it was written by artificial intelligence.",
+      "candidateSources": [
+        "hepi"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 160,
+      "story": "the-university-assignment-is-no-longer-what-it-used-to-be",
+      "claim": "For university students, generative AI has become an ordinary part of studying.",
+      "candidateSources": [
+        "hepi"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 161,
+      "story": "the-university-assignment-is-no-longer-what-it-used-to-be",
+      "claim": "It can explain difficult concepts, organise research, suggest alternative arguments and help with writing.",
+      "candidateSources": [
+        "hepi"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 162,
+      "story": "the-university-assignment-is-no-longer-what-it-used-to-be",
+      "claim": "And some simply ask it to do the assignment.",
+      "candidateSources": [
+        "hepi"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 163,
+      "story": "the-university-assignment-is-no-longer-what-it-used-to-be",
+      "claim": "The distinction is important, although university policies do not always make it particularly clear.",
+      "candidateSources": [
+        "hepi"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 164,
+      "story": "the-university-assignment-is-no-longer-what-it-used-to-be",
+      "claim": "A survey published in March 2026 by the Higher Education Policy Institute (HEPI) found that 95% of undergraduate students in its UK sample had used generative AI in at least one way.",
+      "candidateSources": [
+        "hepi"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 165,
+      "story": "the-university-assignment-is-no-longer-what-it-used-to-be",
+      "claim": "Meanwhile, 94% reported using it to help with assessed work.",
+      "candidateSources": [
+        "hepi"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 166,
+      "story": "the-university-assignment-is-no-longer-what-it-used-to-be",
+      "claim": "The survey was conducted by Savanta in December 2025 and included 1,054 full-time UK undergraduates.",
+      "candidateSources": [
+        "hepi"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 167,
+      "story": "the-university-assignment-is-no-longer-what-it-used-to-be",
+      "claim": "The most striking figure, perhaps, concerns the students who directly include AI-generated text in their assignments.",
+      "candidateSources": [
+        "hepi"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 168,
+      "story": "the-university-assignment-is-no-longer-what-it-used-to-be",
+      "claim": "That proportion increased from 3% in 2024 to 8% in 2025 and 12% in 2026.",
+      "candidateSources": [
+        "hepi"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 169,
+      "story": "the-university-assignment-is-no-longer-what-it-used-to-be",
+      "claim": "AI is no longer an occasional experiment in higher education.",
+      "candidateSources": [
+        "hepi"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 170,
+      "story": "the-university-assignment-is-no-longer-what-it-used-to-be",
+      "claim": "It has become part of the way students approach their work.",
+      "candidateSources": [
+        "hepi"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 171,
+      "story": "the-university-assignment-is-no-longer-what-it-used-to-be",
+      "claim": "Universities have found themselves in an awkward position.",
+      "candidateSources": [
+        "hepi"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 172,
+      "story": "the-university-assignment-is-no-longer-what-it-used-to-be",
+      "claim": "On one hand, they need to protect academic integrity and ensure that students develop the skills their degrees are supposed to teach.",
+      "candidateSources": [
+        "hepi"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 173,
+      "story": "the-university-assignment-is-no-longer-what-it-used-to-be",
+      "claim": "On the other, graduates are entering workplaces where AI literacy is increasingly expected.",
+      "candidateSources": [
+        "hepi"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 174,
+      "story": "the-university-assignment-is-no-longer-what-it-used-to-be",
+      "claim": "Simply banning the technology does not solve the problem.",
+      "candidateSources": [
+        "hepi"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 175,
+      "story": "the-university-assignment-is-no-longer-what-it-used-to-be",
+      "claim": "Students can still access these tools outside the classroom, and prohibiting their use does not teach anyone how to evaluate their output.",
+      "candidateSources": [
+        "hepi"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 176,
+      "story": "the-university-assignment-is-no-longer-what-it-used-to-be",
+      "claim": "The HEPI survey also found that 65% of students said assessment had changed significantly in response to AI.",
+      "candidateSources": [
+        "hepi"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 177,
+      "story": "the-university-assignment-is-no-longer-what-it-used-to-be",
+      "claim": "Some institutions are introducing oral examinations, supervised assignments and assessments that place greater emphasis on the process behind the final submission.",
+      "candidateSources": [
+        "hepi"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 178,
+      "story": "the-university-assignment-is-no-longer-what-it-used-to-be",
+      "claim": "Others are experimenting with explicit rules about which AI tools students can use and how their involvement should be acknowledged.",
+      "candidateSources": [
+        "hepi"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 179,
+      "story": "the-university-assignment-is-no-longer-what-it-used-to-be",
+      "claim": "These changes suggest that universities are beginning to rethink what an assignment is actually supposed to measure.",
+      "candidateSources": [
+        "hepi"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 180,
+      "story": "the-university-assignment-is-no-longer-what-it-used-to-be",
+      "claim": "Another complication is the growing anxiety surrounding AI detection.",
+      "candidateSources": [
+        "hepi"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 181,
+      "story": "the-university-assignment-is-no-longer-what-it-used-to-be",
+      "claim": "Automated detection tools attempt to identify patterns associated with machine-generated writing.",
+      "candidateSources": [
+        "hepi"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 182,
+      "story": "the-university-assignment-is-no-longer-what-it-used-to-be",
+      "claim": "However, their results are not definitive proof of authorship.",
+      "candidateSources": [
+        "hepi"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 183,
+      "story": "the-university-assignment-is-no-longer-what-it-used-to-be",
+      "claim": "A student who writes their own assignment may still face questions about how it was produced.",
+      "candidateSources": [
+        "hepi"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 184,
+      "story": "the-university-assignment-is-no-longer-what-it-used-to-be",
+      "claim": "Meanwhile, someone who has used AI extensively might submit work that does not trigger a detector.",
+      "candidateSources": [
+        "hepi"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 185,
+      "story": "the-university-assignment-is-no-longer-what-it-used-to-be",
+      "claim": "This creates a difficult situation for both students and educators.",
+      "candidateSources": [
+        "hepi"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 186,
+      "story": "the-university-assignment-is-no-longer-what-it-used-to-be",
+      "claim": "Academic misconduct needs to be taken seriously, but accusations also require evidence.",
+      "candidateSources": [
+        "hepi"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 187,
+      "story": "the-university-assignment-is-no-longer-what-it-used-to-be",
+      "claim": "The problem becomes particularly complicated when students are not given consistent guidance about acceptable AI use in the first place.",
+      "candidateSources": [
+        "hepi"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 188,
+      "story": "the-university-assignment-is-no-longer-what-it-used-to-be",
+      "claim": "There is a more interesting question behind the debate about cheating: what should students actually be learning?",
+      "candidateSources": [
+        "hepi"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 189,
+      "story": "the-university-assignment-is-no-longer-what-it-used-to-be",
+      "claim": "If a student asks AI to explain a complicated theory and then uses that explanation to understand the original academic material, the technology may support learning.",
+      "candidateSources": [
+        "hepi"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 190,
+      "story": "the-university-assignment-is-no-longer-what-it-used-to-be",
+      "claim": "If they submit an answer they cannot explain or defend, the educational value becomes considerably harder to identify.",
+      "candidateSources": [
+        "hepi"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 191,
+      "story": "the-university-assignment-is-no-longer-what-it-used-to-be",
+      "claim": "The difference is not necessarily the tool itself.",
+      "candidateSources": [
+        "hepi"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 192,
+      "story": "the-university-assignment-is-no-longer-what-it-used-to-be",
+      "claim": "It is the student's relationship with the work.",
+      "candidateSources": [
+        "hepi"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 193,
+      "story": "the-university-assignment-is-no-longer-what-it-used-to-be",
+      "claim": "Universities now have an opportunity to teach something that will matter beyond graduation: how to question machine-generated information, recognise mistakes, verify sources and remain responsible for the decisions they make.",
+      "candidateSources": [
+        "hepi"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 194,
+      "story": "the-university-assignment-is-no-longer-what-it-used-to-be",
+      "claim": "The traditional university assignment is changing.",
+      "candidateSources": [
+        "hepi"
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": 195,
+      "story": "the-university-assignment-is-no-longer-what-it-used-to-be",
+      "claim": "Whether higher education can adapt without compromising the purpose of education remains an open question.",
+      "candidateSources": [
+        "hepi"
+      ],
+      "status": "needs-review"
+    }
+  ]
+}
