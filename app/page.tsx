@@ -129,33 +129,29 @@ function EditorialEpilogue() {
             <circle cx="179" cy="96" r="5" />
           </svg>
         </div>
-        <p className="epilogue__lead">We used AI to make a publication about AI in journalism. The irony was hardly going to edit itself.</p>
+        <p className="epilogue__lead">We made a site about AI in journalism, with quite a bit of help from AI. We thought you should know.</p>
         <details className="epilogue__details">
           <summary>How this was made <span aria-hidden="true" /></summary>
           <div className="epilogue__body">
             <div>
               <h3>The human brief</h3>
-              <p>Vilte and Anna set the direction, pairing bold type with ultramarine, ivory and orange. They shaped the layouts, chose the editorial focus and pushed for clearer copy and more useful graphics.</p>
+              <p>We chose the stories, colours and layout. We wanted bold type, clear graphics and enough space for the words to breathe.</p>
             </div>
             <div>
               <h3>Building with Codex</h3>
-              <p>Codex helped build and refine the Next.js site through conversational coding. Keystatic manages content and Vercel hosts the publication.</p>
+              <p>We used Codex to build and refine the site. Keystatic manages our content and Vercel hosts it.</p>
             </div>
             <div>
               <h3>Words and pictures</h3>
-              <p>Generative AI assisted with drafting and editing and produced the labelled editorial illustrations. The images are conceptual, not documentary.</p>
+              <p>We used AI to help draft and edit articles and create the labelled illustrations. The images are conceptual.</p>
             </div>
             <div>
               <h3>What changed along the way</h3>
-              <p>Prompts called for sharper graphics and a useful, dryly funny experiment. We simplified it to two headline rounds with sources and a receipt. Overlapping text prompted a layout fix.</p>
+              <p>We asked for sharper graphics and a useful, dryly funny experiment. After a few revisions, we settled on two headline rounds and a receipt. We also fixed text that wandered behind images.</p>
             </div>
             <div>
               <h3>Checking the evidence</h3>
-              <p>Vilte and Anna fact-checked the articles. The experiment uses figures checked against the <a href="https://www.hepi.ac.uk/reports/student-generative-ai-survey-2026/">HEPI survey</a> and <a href="https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary">IEA forecast</a>.</p>
-            </div>
-            <div>
-              <h3>The awkward bit</h3>
-              <p>AI is quite capable of sounding certain. Checking the evidence remains the editor’s job.</p>
+              <p>We fact-checked the articles. The experiment draws on the <a href="https://www.hepi.ac.uk/reports/student-generative-ai-survey-2026/">HEPI survey</a> and <a href="https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary">IEA forecast</a>. AI can sound very sure of itself. We checked anyway.</p>
             </div>
           </div>
         </details>
