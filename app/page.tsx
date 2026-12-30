@@ -97,7 +97,7 @@ export default async function HomePage() {
         <section className="desk-feature" aria-labelledby="desk-feature-title">
           <div><p className="desk-kicker">Behind the headlines</p><h2 id="desk-feature-title">On the <em>Editor’s Desk.</em></h2></div>
           <div><p>Follow the source leads and inspect the evidence behind our stories.</p>
-            <div className="desk-feature__links"><Link href="/newsroom">Explore the AI newsroom ↗</Link><Link href="/editors-desk">SOURCE: Trust me, bro. ↗</Link></div>
+            <div className="desk-feature__links"><Link href="/editors-desk">SOURCE: Trust me, bro. ↗</Link></div>
           </div>
         </section>
 
