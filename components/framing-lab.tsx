@@ -36,6 +36,11 @@ const headlineEmphasis = [
   ["nearly twice", "950 TWh", "power bill", "950 TWh"]
 ];
 
+const quickChoices = [
+  { options: [0, 3], takeaway: "Same survey, different spotlight. One leads with widespread use, the other with direct inclusion. Both figures matter.", facts: "94% used AI for assessed work. 12% included generated text directly. The survey covered 1,054 full-time UK undergraduates." },
+  { options: [0, 3], takeaway: "One headline leads with growth, the other with a big number. Both refer to a forecast for all data centres, including non-AI facilities.", facts: "The IEA projects 950 TWh in 2030, up from 485 TWh in 2025." }
+];
+
 function highlightHeadline(title: string, phrase: string) {
   const index = title.indexOf(phrase);
   if (index < 0) return title;
@@ -103,7 +108,7 @@ export function FramingLab() {
   useEffect(() => {
     setCanShare(typeof navigator.share === "function");
     const restore = () => {
-      const saved = parseChoices(window.location.hash);
+    const saved = parseChoices(window.location.hash);
       if (saved.length) {
         setChoices(saved);
         setRound(1);
@@ -161,28 +166,27 @@ export function FramingLab() {
       <div className="framing-lab__inner">
         <p className="lab-kicker">The editorial experiment</p>
         <h2 id="framing-title">Same facts.<br /><em>Different story.</em></h2>
-        <p className="lab-intro">You’ve already made up your mind. You just haven’t read the article yet.</p>
-        <p className="lab-explainer">Which one would you click? Four openings, one source. These examples were written with AI in advance.</p>
+        <p className="lab-intro">Which headline would you click?</p>
+        <p className="lab-explainer">Pick one of two headlines. See what each leaves out. Two quick rounds, using AI-written examples.</p>
         <div className="lab-stage">
           <div className="lab-stage__top"><strong id="lab-round" tabIndex={-1}>{current.topic}</strong><span>Round {round + 1} of {rounds.length}</span></div>
-          <div className="newsfeed" aria-label="Simulated newsfeed">
-            <div className="newsfeed__bar"><span className="newsfeed__dot" /> The feed <span>Editorial experiment</span></div>
-            {current.versions.map((version, index) => (
-              <article className={"feed-post" + (revealed && chosen?.version === index ? " feed-post--chosen" : "")} key={version.title}>
-                {revealed && <p className="feed-post__frame">{version.frame}{chosen?.version === index ? " · Your pick" : ""}</p>}
+          <div className="quick-headlines" aria-label="Headline choices">
+            {quickChoices[round].options.map((index, position) => {
+              const version = current.versions[index];
+              return <article className={"quick-headline" + (revealed && chosen?.version === index ? " quick-headline--chosen" : "")} key={index}>
+                <span className="quick-headline__letter">{position === 0 ? "A" : "B"}</span>
                 <h3>{revealed ? highlightHeadline(version.title, headlineEmphasis[round][index]) : version.title}</h3>
-                <p>{version.lead}</p>
-                {!revealed && <button type="button" onClick={() => choose(index)}>Choose this headline <span aria-hidden="true">↗</span></button>}
-                {revealed && <div className="feed-post__reveal"><p><mark>{version.emphasis}</mark></p><p><strong>Context left out</strong> {version.omitted}</p></div>}
-              </article>
-            ))}
+                {revealed ? <p>{chosen?.version === index ? "Your pick" : "The other angle"}</p> : <button type="button" onClick={() => choose(index)}>Pick {position === 0 ? "A" : "B"} <span aria-hidden="true">↗</span></button>}
+              </article>;
+            })}
           </div>
           {revealed && (
             <div className="lab-evidence" id="lab-evidence" tabIndex={-1}>
-              <h3>One source. Four angles.</h3>
-              <p>{current.evidence}</p>
-              <a href={current.url} target="_blank" rel="noreferrer">Inspect the evidence ↗</a>
-              {round === 0 && <button type="button" onClick={next}>Try the next story <span aria-hidden="true">→</span></button>}
+              <h3>Same facts, different focus.</h3>
+              <p>{quickChoices[round].takeaway}</p>
+              <p><strong>The facts</strong> · {quickChoices[round].facts}</p>
+              <a href={current.url} target="_blank" rel="noreferrer">Read the source ↗</a>
+              {round === 0 && <button type="button" onClick={next}>Next round <span aria-hidden="true">→</span></button>}
             </div>
           )}
         </div>
