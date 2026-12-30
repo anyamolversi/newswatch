@@ -129,7 +129,7 @@ function EditorialEpilogue() {
             <circle cx="179" cy="96" r="5" />
           </svg>
         </div>
-        <p className="epilogue__lead">We made a site about AI in journalism, with quite a bit of help from AI. We thought you should know.</p>
+        <p className="epilogue__lead">We set out to explore what AI means for journalism.</p>
         <details className="epilogue__details">
           <summary>How this was made <span aria-hidden="true" /></summary>
           <div className="epilogue__body">
@@ -155,6 +155,7 @@ function EditorialEpilogue() {
             </div>
           </div>
         </details>
+        <p className="epilogue__lead">Then we used AI to help build the site. We appreciate the irony.</p>
         <p className="epilogue__signoff">Made with AI. <em>Questioned by a human.</em></p>
       </div>
     </section>
