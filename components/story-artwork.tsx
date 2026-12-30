@@ -32,7 +32,7 @@ export function StoryArtwork({ slug, hero = false }: { slug?: string; hero?: boo
         alt={hero ? photo.alt : ""}
         fill
         priority={hero}
-        sizes={hero ? "(max-width: 720px) 100vw, 45vw" : "(max-width: 720px) 100vw, 33vw"}
+        sizes={hero ? "(max-width: 1600px) 84vw, 1344px" : "(max-width: 720px) 100vw, 33vw"}
       />
       {hero && <figcaption>AI-generated illustration</figcaption>}
     </figure>
