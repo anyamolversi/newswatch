@@ -1,34 +1,34 @@
 import Image from "next/image";
 
-const photographs: Record<string, { file: string; alt: string }> = {
+const illustrations: Record<string, { file: string; alt: string }> = {
   "lost-in-translation-can-ai-save-the-worlds-smaller-languages": {
     file: "languages",
-    alt: "Phonetic notes and a field recorder on a sunlit desk",
+    alt: "Halftone collage of phonetic notes and a field recorder",
   },
   "the-environmental-cost-of-asking-ai-a-question": {
     file: "environment",
-    alt: "A long aisle of server racks in a data centre",
+    alt: "Halftone collage of server racks and a water droplet",
   },
   "seeing-is-no-longer-believing-the-crisis-of-visual-evidence": {
     file: "evidence",
-    alt: "A photographic contact sheet examined through a glass prism",
+    alt: "Halftone collage of a photographic contact sheet under a magnifying glass",
   },
   "the-entry-level-journalist-is-becoming-an-endangered-species": {
     file: "journalism",
-    alt: "A reporter taking notes at a newsroom desk",
+    alt: "Halftone collage of a reporter’s notebook, microphone and newspaper",
   },
   "the-university-assignment-is-no-longer-what-it-used-to-be": {
     file: "university",
-    alt: "A student working in a notebook beside a laptop in a library",
+    alt: "Halftone collage of an essay notebook and laptop",
   },
 };
 
 export function StoryArtwork({ slug, hero = false }: { slug?: string; hero?: boolean }) {
-  const photo = photographs[slug ?? ""] ?? photographs["lost-in-translation-can-ai-save-the-worlds-smaller-languages"];
+  const photo = illustrations[slug ?? ""] ?? illustrations["lost-in-translation-can-ai-save-the-worlds-smaller-languages"];
   return (
     <figure className={`article-photo${hero ? " article-photo--hero" : ""}`}>
       <Image
-        src={`/${photo.file}.jpg`}
+        src={`/${photo.file}-collage.jpg`}
         alt={hero ? photo.alt : ""}
         fill
         priority={hero}
