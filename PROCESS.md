@@ -8,7 +8,7 @@ Anna developed the visual direction, researched references, selected the palette
 
 The homepage now leads into the stories and the framing experiment. The closing note points readers back to checking the evidence. Decorative labels were reduced while source links and meaningful context remain. Article pages retain the original stories and their visual notes, with selected related reading and a discreet progress bar.
 
-The framing experiment uses two sets of three pre-written openings. A reader picks an opening before seeing its framing, the emphasis and the missing context. The source panel links to the HEPI survey or the IEA forecast. Results describe the two choices without making psychological claims. A link encodes the choices in the URL fragment. Native sharing is available where the browser supports it, with a copy-link fallback.
+The framing experiment uses two sets of four pre-written openings. A reader picks an opening before seeing its framing, the emphasis and the missing context. The source panel links to the HEPI survey or the IEA forecast. Results describe the two choices without making psychological claims. A link encodes the choices in the URL fragment. Native sharing is available where the browser supports it, with a copy-link fallback.
 
 The examples were written with Codex in this development session using the linked source material. They are static AI-assisted examples, with no live model calls. The exact underlying model identifier is not available here. The working instruction was to create contrasting openings from verified evidence, conceal the framing until selection and explain differences without inventing statistics. Human editorial review is still needed before treating these examples as publication-ready.
 
@@ -23,3 +23,11 @@ Controls use native buttons and links, the experiment announces changes to assis
 The production build and TypeScript check passed with Next.js 16.5.3. The first build exposed a Keystatic credential requirement during route collection. Initialising the API handler on request allowed public pages to build without editor credentials. Editing still requires the existing GitHub configuration.
 
 The local production homepage, first reveal, second round and result card were checked in the browser. The HEPI, IEA and European Commission source pages were reviewed. Native sharing depends on the device and was not completed through an external share sheet. Confirm the framing copy and remaining article sources with a human editor. Check the team contribution details before submitting the course report.
+
+## Art direction revision
+
+Anna’s existing palette, logo and typography remain. The homepage now uses an AI-generated editorial collage, with a large featured story and staggered supporting covers. Short display headlines link to the original article titles and text. The collage is labelled as an illustration.
+
+The framing experiment now uses a simulated feed. Readers choose before seeing the framing and omitted context. The receipt records the two choices and their emphasis, and can be downloaded as a PNG. It makes no claim about personality or political bias. The examples remain pre-written with Codex, with no live API or external service. No live generation was added because it would require credentials, usage controls and approval for an external service.
+
+The hero was generated with the built-in image tool and saved as `public/editorial-eye.jpg`. The prompt requested a wide, text-free, tactile halftone eye collage with torn paper, an orange editorial pencil mark and ultramarine and cream tones. Human review is still needed for headline framing and the source claims in the articles.
