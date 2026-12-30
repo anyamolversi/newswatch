@@ -129,33 +129,33 @@ function EditorialEpilogue() {
             <circle cx="179" cy="96" r="5" />
           </svg>
         </div>
-        <p className="epilogue__lead">We made a publication about the uneasy relationship between journalism and AI. AI helped us make it. The elephant has, admittedly, been in the room all along.</p>
+        <p className="epilogue__lead">We used AI to make a publication about AI in journalism. The irony was hardly going to edit itself.</p>
         <details className="epilogue__details">
           <summary>How this was made <span aria-hidden="true" /></summary>
           <div className="epilogue__body">
             <div>
               <h3>The human brief</h3>
-              <p>Vilte and Anna shaped Byline/Byte around a question they wanted readers to sit with. What happens to journalism when AI becomes part of the newsroom? Their brief paired bold editorial typography with ultramarine and warm ivory. Orange draws the eye to key moments, while mint highlights information worth pausing over. The layouts give headlines room to land and let illustrations support the story. Throughout the revisions, they pushed for clearer copy, more useful graphics and an experiment with a little dry humour.</p>
+              <p>Vilte and Anna set the direction, pairing bold type with ultramarine, ivory and orange. They shaped the layouts, chose the editorial focus and pushed for clearer copy and more useful graphics.</p>
             </div>
             <div>
               <h3>Building with Codex</h3>
-              <p>Codex helped turn the direction into a Next.js site through conversational development, often called vibe coding. We used it to revise the article layouts, headline experiment and receipt. Keystatic supports the content and Vercel hosts the site.</p>
+              <p>Codex helped build and refine the Next.js site through conversational coding. Keystatic manages content and Vercel hosts the publication.</p>
             </div>
             <div>
               <h3>Words and pictures</h3>
-              <p>Generative AI helped with article drafting and editing, and created the editorial illustrations. The illustrations are labelled and should not be read as documentary photographs. The extent of AI drafting varies by article and needs author confirmation.</p>
+              <p>Generative AI assisted with drafting and editing and produced the labelled editorial illustrations. The images are conceptual, not documentary.</p>
             </div>
             <div>
               <h3>What changed along the way</h3>
-              <p>One prompt was “make infografics more stylish”. Another asked for an interactive section that was useful, engaging and dryly funny. The experiment became two rounds of pre-written headlines with source links and a receipt. Text also ran too close to images, so the layout now gives each its own space. These are highlights from the prompts and revisions.</p>
+              <p>Prompts called for sharper graphics and a useful, dryly funny experiment. We simplified it to two headline rounds with sources and a receipt. Overlapping text prompted a layout fix.</p>
             </div>
             <div>
               <h3>Checking the evidence</h3>
-              <p>Vilte and Anna fact-checked the articles and their claims. Article pages link to original sources where supplied. The headline experiment draws on the <a href="https://www.hepi.ac.uk/reports/student-generative-ai-survey-2026/">HEPI survey</a> and the <a href="https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary">IEA forecast</a>. The figures were checked against those sources during development. AI helped shape the presentation, while the responsibility for checking the evidence stayed with the editors.</p>
+              <p>Vilte and Anna fact-checked the articles. The experiment uses figures checked against the <a href="https://www.hepi.ac.uk/reports/student-generative-ai-survey-2026/">HEPI survey</a> and <a href="https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary">IEA forecast</a>.</p>
             </div>
             <div>
               <h3>The awkward bit</h3>
-              <p>AI can make a sentence sound assured long before it earns that confidence. Using it to explain its own risks makes disclosure, source checks and editorial responsibility especially important. A polished page is a poor substitute for evidence.</p>
+              <p>AI is quite capable of sounding certain. Checking the evidence remains the editor’s job.</p>
             </div>
           </div>
         </details>
