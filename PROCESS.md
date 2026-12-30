@@ -20,4 +20,6 @@ Controls use native buttons and links, the experiment announces changes to assis
 
 ## Checks
 
-Record the results of the final build and browser checks here after deployment. Confirm all source links and the framing copy with a human editor. Check the team contribution details before submitting the course report.
+The production build and TypeScript check passed with Next.js 16.5.3. The first build exposed a Keystatic credential requirement during route collection. Initialising the API handler on request allowed public pages to build without editor credentials. Editing still requires the existing GitHub configuration.
+
+The local production homepage, first reveal, second round and result card were checked in the browser. The HEPI, IEA and European Commission source pages were reviewed. Native sharing depends on the device and was not completed through an external share sheet. Confirm the framing copy and remaining article sources with a human editor. Check the team contribution details before submitting the course report.
