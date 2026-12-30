@@ -70,6 +70,18 @@ export default async function HomePage() {
             <p className="empty-stories">Stories are on their way.</p>
           )}
         </section>
+
+        <section className="closing-note" aria-labelledby="closing-title">
+          <div className="closing-note__inner">
+            <p className="closing-note__label"><span aria-hidden="true">✳</span> A note from the desk</p>
+            <div className="closing-note__copy">
+              <h2 id="closing-title">And yes, <em>we asked AI.</em></h2>
+              <p>Making a website about AI for an AI class was always going to be a slightly awkward interview.</p>
+              <p>We used AI to explore the brand, shape the copy, create illustrations and help build the site. We chose the stories and the direction, and we’re responsible for what you read here.</p>
+              <p className="closing-note__signoff">Anna &amp; Vilte <span>·</span> Byline/Byte</p>
+            </div>
+          </div>
+        </section>
       </main>
 
       <footer className="site-footer">
