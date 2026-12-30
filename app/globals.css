@@ -993,3 +993,8 @@ button, a { -webkit-tap-highlight-color: transparent; }
   .editorial-stories__rest .editorial-card__arrow { padding: 4px 8px; font-size: 15px; }
 }
 .feed-post h3 mark { background: var(--mint); color: var(--ink); }
+.receipt-download { display: inline-block; cursor: pointer; border: 1px solid var(--cream); padding: 10px 14px; font-size: 14px; font-weight: 700; }
+.receipt-download:hover { background: var(--cream); color: var(--ink); }
+.receipt-preview { margin-top: 20px; }
+.receipt-preview summary { cursor: pointer; text-decoration: underline; text-underline-offset: 4px; }
+.receipt-preview img { display: block; width: min(100%, 300px); height: auto; margin-top: 14px; }
