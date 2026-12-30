@@ -10,7 +10,7 @@ function StoryCard({ story }: { story: Story }) {
   return (
     <article className="story-card">
       <Link className="story-card__art-link" href={`/stories/${slug}`} aria-label={`Read: ${entry.title}`}>
-        <StoryArtwork variant={entry.artwork} />
+        <StoryArtwork slug={slug} />
         <span className="card-arrow" aria-hidden="true">↗</span>
       </Link>
       <div className="story-card__copy">
